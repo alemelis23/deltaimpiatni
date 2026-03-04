@@ -2,349 +2,1298 @@
 <html lang="it">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Delta Impianti Snc | Impianti Elettrici Portoscuso – Sulcis Iglesiente</title>
-<meta name="description" content="Delta Impianti Snc: impianti elettrici civili e industriali, fotovoltaico, videosorveglianza e allarmi a Portoscuso nel Sulcis Iglesiente. Preventivo gratuito.">
-<meta name="keywords" content="impianti elettrici Portoscuso, elettricista Portoscuso, impianti elettrici Sulcis Iglesiente, fotovoltaico Portoscuso, videosorveglianza Portoscuso, allarmi Portoscuso">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://www.deltaimpianti.it/">
-<meta property="og:title" content="Delta Impianti Snc | Impianti Elettrici Portoscuso">
-<meta property="og:description" content="Impianti elettrici, fotovoltaico, videosorveglianza a Portoscuso e nel Sulcis Iglesiente.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Impianti Elettrici Portoscuso | Delta Impianti – Elettricista Sulcis Iglesiente</title>
+<meta name="description" content="Delta Impianti realizza impianti elettrici civili e industriali a Portoscuso e nel Sulcis Iglesiente. Fotovoltaico, videosorveglianza, allarmi. Preventivi gratuiti.">
+<meta name="keywords" content="impianti elettrici Portoscuso, elettricista Portoscuso, impianti elettrici Sulcis Iglesiente, impianti fotovoltaici Portoscuso, videosorveglianza Portoscuso, installazione allarmi Portoscuso">
+<meta name="geo.region" content="IT-SU">
+<meta name="geo.placename" content="Portoscuso, Sardegna">
+<meta property="og:title" content="Delta Impianti Snc – Impianti Elettrici Portoscuso e Sulcis Iglesiente">
+<meta property="og:description" content="Installazione, manutenzione e sistemi tecnologici a Portoscuso. Preventivo gratuito.">
 <meta property="og:type" content="website">
+<link rel="canonical" href="https://www.deltaimpianti.it/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
   "@type":"ElectricalContractor",
   "name":"Delta Impianti Snc di Boi Stefano e Usai Luca",
-  "address":{"@type":"PostalAddress","streetAddress":"Traversa Asproni 7","addressLocality":"Portoscuso","addressRegion":"SU","postalCode":"09010","addressCountry":"IT"},
-  "telephone":"+39 0781 000000",
+  "description":"Installazione e manutenzione impianti elettrici civili e industriali, fotovoltaico, videosorveglianza, allarmi e reti dati a Portoscuso e nel Sulcis Iglesiente.",
+  "address":{"@type":"PostalAddress","streetAddress":"Traversa Asproni 7","addressLocality":"Portoscuso","postalCode":"09010","addressRegion":"SU","addressCountry":"IT"},
+  "telephone":"+390781509000",
   "email":"info@deltaimpianti.it",
-  "url":"https://www.deltaimpianti.it",
-  "areaServed":"Sulcis Iglesiente",
-  "serviceType":["Impianti elettrici","Fotovoltaico","Videosorveglianza","Sistemi di allarme","Reti dati"]
+  "areaServed":["Portoscuso","Carbonia","Iglesias","Sant'Antioco","Sulcis Iglesiente"],
+  "serviceType":["Impianti elettrici civili","Impianti elettrici industriali","Impianti fotovoltaici","Videosorveglianza TVCC","Sistemi di allarme","Impianti TV","Reti dati"],
+  "openingHours":"Mo-Fr 08:00-18:00, Sa 08:00-13:00",
+  "priceRange":"€€"
 }
 </script>
+<style>
+/* ── RESET & ROOT ── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;font-size:16px;}
+
+:root{
+  --red:#B8100A;
+  --red-dark:#8C0C07;
+  --red-light:#D4180F;
+  --red-subtle:rgba(184,16,10,0.08);
+  --red-border:rgba(184,16,10,0.2);
+  --ink:#1A1614;
+  --ink-2:#2E2A28;
+  --ink-3:#47423F;
+  --mid:#7A736E;
+  --stone:#A09890;
+  --warm:#C8C0BB;
+  --cream:#EDE9E4;
+  --bg:#F6F4F0;
+  --bg-2:#FDFCFB;
+  --white:#FFFFFF;
+  --border:#DDD8D3;
+  --border-light:#EAE6E1;
+  --font-display:'Playfair Display',Georgia,serif;
+  --font-body:'DM Sans',system-ui,sans-serif;
+  --r:4px;
+  --shadow-sm:0 1px 4px rgba(0,0,0,0.07),0 2px 8px rgba(0,0,0,0.05);
+  --shadow-md:0 4px 16px rgba(0,0,0,0.09),0 1px 4px rgba(0,0,0,0.05);
+  --shadow-lg:0 12px 40px rgba(0,0,0,0.12),0 2px 8px rgba(0,0,0,0.06);
+  --shadow-red:0 8px 32px rgba(184,16,10,0.22);
+  --t:0.22s cubic-bezier(0.4,0,0.2,1);
+}
+
+body{font-family:var(--font-body);background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased;}
+
+/* ── UTILS ── */
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px;}
+.section{padding:100px 0;}
+.section-white{background:var(--bg-2);}
+.section-cream{background:var(--cream);}
+.section-ink{background:var(--ink);color:var(--white);}
+
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--font-body);font-size:11px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--red);margin-bottom:18px;}
+.eyebrow::before{content:'';width:28px;height:2px;background:var(--red);flex-shrink:0;}
+
+h1,h2,h3,h4{font-family:var(--font-display);line-height:1.1;}
+.display{font-size:clamp(44px,6vw,84px);font-weight:800;line-height:1.0;letter-spacing:-1px;}
+.h2{font-size:clamp(32px,4vw,52px);font-weight:700;letter-spacing:-0.5px;}
+.h3{font-size:clamp(20px,2.5vw,28px);font-weight:700;}
+.h4{font-size:18px;font-weight:600;}
+
+.lead{font-size:clamp(16px,1.5vw,19px);font-weight:300;color:var(--ink-3);line-height:1.75;}
+.body-text{font-size:15px;color:var(--mid);line-height:1.8;}
+
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:var(--font-body);font-size:14px;font-weight:600;letter-spacing:0.3px;text-decoration:none;padding:15px 28px;border-radius:var(--r);border:none;cursor:pointer;transition:var(--t);white-space:nowrap;}
+.btn svg{width:16px;height:16px;flex-shrink:0;transition:transform var(--t);}
+.btn:hover svg{transform:translateX(3px);}
+.btn-red{background:var(--red);color:var(--white);box-shadow:var(--shadow-red);}
+.btn-red:hover{background:var(--red-dark);transform:translateY(-2px);box-shadow:0 12px 40px rgba(184,16,10,0.3);}
+.btn-outline{background:transparent;color:var(--ink);border:1.5px solid var(--border);}
+.btn-outline:hover{border-color:var(--red);color:var(--red);transform:translateY(-2px);}
+.btn-outline-white{background:transparent;color:var(--white);border:1.5px solid rgba(255,255,255,0.35);}
+.btn-outline-white:hover{border-color:var(--white);background:rgba(255,255,255,0.08);transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:var(--red);border:1.5px solid var(--red-border);padding:12px 22px;font-size:13px;}
+.btn-ghost:hover{background:var(--red-subtle);border-color:var(--red);}
+
+/* ── NAVBAR ── */
+.navbar{position:fixed;top:0;left:0;right:0;z-index:200;transition:var(--t);}
+.navbar.at-top{background:transparent;}
+.navbar.scrolled{background:rgba(253,252,251,0.96);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--border-light);box-shadow:var(--shadow-sm);}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px;max-width:1200px;margin:0 auto;padding:0 28px;}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;cursor:pointer;}
+.logo-mark{width:42px;height:42px;flex-shrink:0;}
+.logo-text{display:flex;flex-direction:column;line-height:1.15;}
+.logo-name{font-family:var(--font-display);font-size:19px;font-weight:700;color:var(--ink);letter-spacing:-0.3px;}
+.logo-sub{font-size:10px;font-weight:500;color:var(--mid);letter-spacing:1.5px;text-transform:uppercase;}
+.navbar.at-top .logo-name{color:var(--white);}
+.navbar.at-top .logo-sub{color:rgba(255,255,255,0.6);}
+.nav-links{display:flex;align-items:center;gap:2px;list-style:none;}
+.nav-links a{font-size:13px;font-weight:500;color:var(--ink-3);text-decoration:none;padding:8px 14px;border-radius:var(--r);transition:var(--t);cursor:pointer;letter-spacing:0.1px;}
+.nav-links a:hover,.nav-links a.active{color:var(--ink);background:rgba(0,0,0,0.05);}
+.navbar.at-top .nav-links a{color:rgba(255,255,255,0.8);}
+.navbar.at-top .nav-links a:hover{color:var(--white);background:rgba(255,255,255,0.1);}
+.nav-actions{display:flex;align-items:center;gap:12px;}
+.nav-tel{display:flex;align-items:center;gap:7px;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;transition:var(--t);}
+.nav-tel svg{color:var(--red);width:14px;height:14px;}
+.nav-tel:hover{color:var(--red);}
+.navbar.at-top .nav-tel{color:var(--white);}
+.ham{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px;}
+.ham span{display:block;width:22px;height:1.5px;background:var(--ink);border-radius:1px;transition:var(--t);}
+.navbar.at-top .ham span{background:var(--white);}
+.ham.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg);}
+.ham.open span:nth-child(2){opacity:0;}
+.ham.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg);}
+.mob-menu{display:none;flex-direction:column;background:var(--bg-2);border-top:1px solid var(--border-light);padding:12px 24px 24px;gap:2px;}
+.mob-menu.open{display:flex;}
+.mob-menu a{font-size:15px;font-weight:500;color:var(--ink-3);text-decoration:none;padding:13px 0;border-bottom:1px solid var(--border-light);transition:var(--t);cursor:pointer;}
+.mob-menu a:last-of-type{border-bottom:none;}
+.mob-menu a:hover{color:var(--red);padding-left:6px;}
+.mob-menu .btn-red{margin-top:16px;justify-content:center;}
+
+/* ── PAGES ── */
+.page{display:none;}
+.page.active{display:block;}
+
+/* ── HERO ── */
+.hero{min-height:100vh;background:var(--ink-2);display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;padding:96px 0 80px;}
+.hero-canvas{position:absolute;inset:0;z-index:0;}
+/* Diagonal red accent stripe */
+.hero-stripe{position:absolute;top:0;right:0;width:42%;height:100%;z-index:0;overflow:hidden;}
+.hero-stripe::before{content:'';position:absolute;top:-10%;right:-5%;width:85%;height:120%;background:rgba(184,16,10,0.07);transform:skewX(-8deg);}
+.hero-stripe::after{content:'';position:absolute;top:0;right:20%;width:1px;height:100%;background:linear-gradient(to bottom,transparent,rgba(184,16,10,0.25),transparent);}
+/* Subtle grid texture */
+.hero-grid{position:absolute;inset:0;z-index:0;background-image:linear-gradient(rgba(255,255,255,0.02) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.02) 1px,transparent 1px);background-size:64px 64px;}
+.hero-content{position:relative;z-index:1;}
+.hero-eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:28px;}
+.hero-eyebrow-line{width:40px;height:1.5px;background:var(--red);}
+.hero-eyebrow-text{font-size:11px;font-weight:600;letter-spacing:3.5px;text-transform:uppercase;color:rgba(255,255,255,0.5);}
+.hero h1{color:var(--white);margin-bottom:24px;}
+.hero h1 em{font-style:normal;color:var(--red-light);}
+.hero-sub{font-size:clamp(15px,1.4vw,18px);font-weight:300;color:rgba(255,255,255,0.6);max-width:520px;line-height:1.8;margin-bottom:44px;}
+.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin-bottom:72px;}
+.hero-trust{display:flex;align-items:center;flex-wrap:wrap;gap:24px;padding-top:36px;border-top:1px solid rgba(255,255,255,0.08);}
+.hero-trust-item{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:500;color:rgba(255,255,255,0.45);letter-spacing:0.3px;}
+.hero-trust-item::before{content:'✓';color:var(--red);font-weight:700;font-size:13px;}
+/* Scroll indicator */
+.scroll-cue{position:absolute;bottom:36px;right:32px;z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px;cursor:pointer;}
+.scroll-cue-line{width:1px;height:44px;background:linear-gradient(to bottom,rgba(255,255,255,0.3),transparent);animation:scrl 2.2s ease-in-out infinite;}
+@keyframes scrl{0%{transform:scaleY(0);transform-origin:top;}50%{transform:scaleY(1);transform-origin:top;}51%{transform:scaleY(1);transform-origin:bottom;}100%{transform:scaleY(0);transform-origin:bottom;}}
+.scroll-cue-label{font-size:9px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:rgba(255,255,255,0.3);}
+
+/* ── TRUST BAR ── */
+.trust-bar{background:var(--bg-2);border-bottom:1px solid var(--border-light);padding:22px 0;}
+.trust-bar-inner{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:36px;}
+.trust-item{display:flex;align-items:center;gap:9px;font-size:12px;font-weight:500;color:var(--mid);letter-spacing:0.2px;}
+.trust-item svg{color:var(--red);width:16px;height:16px;flex-shrink:0;}
+
+/* ── SECTION HEADER ── */
+.sh{margin-bottom:60px;}
+.sh.center{text-align:center;}
+.sh.center .eyebrow{justify-content:center;}
+.sh h2{margin-bottom:16px;}
+.sh p{font-size:17px;color:var(--mid);line-height:1.75;max-width:580px;}
+.sh.center p{margin:0 auto;}
+
+/* ── SERVICES GRID ── */
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1px;background:var(--border-light);}
+.svc-card{background:var(--bg-2);padding:40px 36px;transition:var(--t);position:relative;overflow:hidden;cursor:pointer;}
+.svc-card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--red);transform:scaleY(0);transform-origin:bottom;transition:transform var(--t);}
+.svc-card:hover{background:var(--white);transform:translateY(-3px);box-shadow:var(--shadow-md);}
+.svc-card:hover::before{transform:scaleY(1);}
+.svc-ico{width:52px;height:52px;background:var(--red-subtle);border:1px solid var(--red-border);border-radius:var(--r);display:flex;align-items:center;justify-content:center;margin-bottom:22px;color:var(--red);transition:var(--t);}
+.svc-ico svg{width:26px;height:26px;}
+.svc-card:hover .svc-ico{background:var(--red);color:var(--white);border-color:var(--red);}
+.svc-card h3{font-family:var(--font-display);font-size:21px;font-weight:700;margin-bottom:12px;color:var(--ink);}
+.svc-card p{font-size:14px;color:var(--mid);line-height:1.75;}
+.svc-link{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;letter-spacing:0.5px;text-transform:uppercase;color:var(--red);margin-top:20px;transition:var(--t);cursor:pointer;}
+.svc-link svg{width:14px;height:14px;transition:transform var(--t);}
+.svc-link:hover svg{transform:translateX(4px);}
+
+/* ── WHY US ── */
+.why-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:32px;}
+.why-card{padding:36px 32px;background:var(--white);border:1px solid var(--border-light);border-radius:var(--r);transition:var(--t);}
+.why-card:hover{border-color:var(--red-border);box-shadow:var(--shadow-md);transform:translateY(-4px);}
+.why-card-top{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:20px;}
+.why-icon{width:48px;height:48px;background:var(--red-subtle);border-radius:var(--r);display:flex;align-items:center;justify-content:center;color:var(--red);}
+.why-icon svg{width:22px;height:22px;}
+.why-num{font-family:var(--font-display);font-size:36px;font-weight:800;color:var(--border-light);line-height:1;}
+.why-card h3{font-family:var(--font-display);font-size:19px;font-weight:700;margin-bottom:10px;color:var(--ink);}
+.why-card p{font-size:14px;color:var(--mid);line-height:1.75;}
+
+/* ── TWO-COL SPLIT ── */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+.split.reverse{direction:rtl;}
+.split.reverse>*{direction:ltr;}
+.split-visual{position:relative;}
+.split-img{aspect-ratio:4/5;background:var(--cream);border-radius:var(--r);overflow:hidden;position:relative;}
+.split-img-inner{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;}
+.split-img svg{width:100px;height:100px;color:var(--warm);}
+/* Red accent block floating */
+.split-accent{position:absolute;bottom:-20px;right:-20px;background:var(--red);color:var(--white);border-radius:var(--r);padding:24px 28px;min-width:160px;box-shadow:var(--shadow-red);}
+.split-accent .acc-num{font-family:var(--font-display);font-size:40px;font-weight:800;line-height:1;display:block;}
+.split-accent .acc-label{font-size:11px;font-weight:500;opacity:0.85;letter-spacing:0.5px;margin-top:4px;display:block;}
+.split-content h2{margin-bottom:20px;}
+.split-content>p{font-size:16px;color:var(--mid);line-height:1.8;margin-bottom:16px;}
+.split-vals{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:28px 0 32px;}
+.sv-item{display:flex;align-items:flex-start;gap:10px;padding:14px;background:var(--bg);border:1px solid var(--border-light);border-radius:var(--r);}
+.sv-ico{color:var(--red);margin-top:1px;flex-shrink:0;}
+.sv-ico svg{width:16px;height:16px;}
+.sv-text h4{font-size:13px;font-weight:600;margin-bottom:2px;}
+.sv-text p{font-size:12px;color:var(--mid);margin:0;}
+
+/* ── PROCESS ── */
+.proc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;}
+.proc-grid::before{content:'';position:absolute;top:28px;left:12.5%;right:12.5%;height:1px;background:linear-gradient(to right,var(--border-light) 0%,var(--red-border) 50%,var(--border-light) 100%);z-index:0;}
+.proc-item{padding:0 20px 0 0;position:relative;z-index:1;}
+.proc-item:last-child{padding-right:0;}
+.proc-num-wrap{display:flex;align-items:center;margin-bottom:28px;}
+.proc-num{width:56px;height:56px;border-radius:50%;background:var(--white);border:2px solid var(--border-light);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:22px;font-weight:800;color:var(--ink-3);flex-shrink:0;transition:var(--t);z-index:1;}
+.proc-item:hover .proc-num{background:var(--red);color:var(--white);border-color:var(--red);box-shadow:var(--shadow-red);}
+.proc-item h3{font-family:var(--font-display);font-size:17px;font-weight:700;margin-bottom:10px;}
+.proc-item p{font-size:13px;color:var(--mid);line-height:1.75;}
+
+/* ── CTA BAND ── */
+.cta-band{background:var(--ink);padding:80px 0;position:relative;overflow:hidden;}
+.cta-band::before{content:'';position:absolute;top:0;bottom:0;right:0;width:35%;background:var(--red);clip-path:polygon(15% 0,100% 0,100% 100%,0% 100%);}
+.cta-inner{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:32px;position:relative;z-index:1;}
+.cta-inner h2{font-family:var(--font-display);font-size:clamp(26px,3.5vw,44px);font-weight:800;color:var(--white);line-height:1.1;}
+.cta-inner p{font-size:16px;color:rgba(255,255,255,0.6);margin-top:10px;max-width:480px;}
+.cta-btns{display:flex;gap:14px;flex-wrap:wrap;flex-shrink:0;}
+
+/* ── STATS STRIP ── */
+.stats-strip{background:var(--red);padding:56px 0;}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;text-align:center;}
+.stat-item{padding:0 32px;border-right:1px solid rgba(255,255,255,0.15);}
+.stat-item:last-child{border-right:none;}
+.stat-n{font-family:var(--font-display);font-size:clamp(36px,4vw,56px);font-weight:800;color:var(--white);line-height:1;display:block;}
+.stat-l{font-size:12px;font-weight:500;color:rgba(255,255,255,0.7);margin-top:6px;display:block;letter-spacing:0.5px;}
+
+/* ── TESTIMONIALS ── */
+.test-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px;}
+.test-card{background:var(--white);border:1px solid var(--border-light);border-radius:var(--r);padding:32px 36px;transition:var(--t);}
+.test-card:hover{border-color:var(--red-border);box-shadow:var(--shadow-md);}
+.test-stars{color:var(--red);font-size:14px;letter-spacing:2px;margin-bottom:16px;}
+.test-quote{font-family:var(--font-display);font-size:15px;font-style:italic;color:var(--ink-3);line-height:1.8;margin-bottom:24px;}
+.test-author{display:flex;align-items:center;gap:12px;}
+.test-avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--red-dark),var(--red-light));display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:15px;font-weight:700;color:white;}
+.test-name{font-size:14px;font-weight:600;color:var(--ink);}
+.test-loc{font-size:12px;color:var(--stone);}
+
+/* ── FAQ ── */
+.faq-wrap{max-width:780px;margin:0 auto;}
+.faq-item{border-bottom:1px solid var(--border-light);}
+.faq-q{display:flex;justify-content:space-between;align-items:center;padding:22px 0;cursor:pointer;gap:20px;user-select:none;}
+.faq-q-text{font-family:var(--font-display);font-size:17px;font-weight:700;color:var(--ink);transition:var(--t);}
+.faq-q:hover .faq-q-text{color:var(--red);}
+.faq-toggle{width:30px;height:30px;border-radius:50%;background:var(--bg);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--mid);font-size:18px;font-weight:300;transition:var(--t);}
+.faq-item.open .faq-toggle{background:var(--red);border-color:var(--red);color:var(--white);transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height 0.38s cubic-bezier(0.4,0,0.2,1);}
+.faq-a-inner{padding:0 0 22px;font-size:15px;color:var(--mid);line-height:1.8;}
+.faq-item.open .faq-a{max-height:260px;}
+
+/* ── CONTACT PAGE ── */
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:60px;align-items:start;}
+.contact-info h2{margin-bottom:14px;}
+.contact-info>p{font-size:16px;color:var(--mid);line-height:1.75;margin-bottom:36px;}
+.ci-items{display:flex;flex-direction:column;gap:16px;}
+.ci-item{display:flex;align-items:flex-start;gap:16px;padding:18px 20px;background:var(--white);border:1px solid var(--border-light);border-radius:var(--r);transition:var(--t);}
+.ci-item:hover{border-color:var(--red-border);}
+.ci-ico{width:40px;height:40px;border-radius:var(--r);background:var(--red-subtle);border:1px solid var(--red-border);display:flex;align-items:center;justify-content:center;color:var(--red);flex-shrink:0;}
+.ci-ico svg{width:18px;height:18px;}
+.ci-label{font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--stone);margin-bottom:3px;}
+.ci-val a,.ci-val p{font-size:15px;font-weight:500;color:var(--ink);text-decoration:none;}
+.ci-val a:hover{color:var(--red);}
+.hours-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px;}
+.hour-item{background:var(--white);border:1px solid var(--border-light);border-radius:var(--r);padding:14px 16px;}
+.hour-day{font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--stone);margin-bottom:4px;}
+.hour-time{font-size:14px;font-weight:500;color:var(--ink);}
+
+/* ── FORM ── */
+.form-box{background:var(--white);border:1px solid var(--border-light);border-radius:8px;padding:44px 40px;box-shadow:var(--shadow-md);}
+.form-box h3{font-family:var(--font-display);font-size:26px;font-weight:700;margin-bottom:6px;}
+.form-box>p{font-size:14px;color:var(--mid);margin-bottom:28px;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.fg{margin-bottom:16px;}
+.fg.full{grid-column:1/-1;}
+.fg label{display:block;font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--mid);margin-bottom:7px;}
+.fg input,.fg select,.fg textarea{width:100%;background:var(--bg);border:1.5px solid var(--border);color:var(--ink);font-family:var(--font-body);font-size:15px;padding:13px 16px;border-radius:var(--r);transition:var(--t);outline:none;appearance:none;}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--red);background:var(--white);box-shadow:0 0 0 3px var(--red-subtle);}
+.fg textarea{resize:vertical;min-height:110px;}
+.fg select option{background:var(--white);}
+.form-submit{width:100%;justify-content:center;font-size:15px;padding:17px;margin-top:4px;}
+.form-note{text-align:center;font-size:11px;color:var(--stone);margin-top:12px;}
+.form-success{display:none;text-align:center;padding:32px;background:rgba(16,185,129,0.07);border:1px solid rgba(16,185,129,0.25);border-radius:var(--r);margin-top:16px;}
+.form-success.show{display:block;}
+.form-success svg{color:#10B981;width:44px;height:44px;margin:0 auto 12px;display:block;}
+.form-success h4{font-family:var(--font-display);font-size:22px;font-weight:700;color:#10B981;margin-bottom:8px;}
+.form-success p{font-size:14px;color:var(--mid);}
+
+/* ── MAP ── */
+.map-box{aspect-ratio:4/3;background:var(--cream);border:1px solid var(--border-light);border-radius:var(--r);overflow:hidden;display:flex;align-items:center;justify-content:center;margin-top:24px;}
+.map-inner{text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px;}
+.map-inner svg{color:var(--red);width:40px;height:40px;}
+.map-inner p{font-size:14px;color:var(--mid);}
+.map-inner a{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:var(--red);text-decoration:none;padding:10px 18px;border:1px solid var(--red-border);border-radius:var(--r);transition:var(--t);}
+.map-inner a:hover{background:var(--red-subtle);}
+
+/* ── WORKS ── */
+.works-filter{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px;}
+.wf-btn{font-family:var(--font-body);font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;background:var(--white);color:var(--mid);border:1.5px solid var(--border);border-radius:var(--r);padding:8px 18px;cursor:pointer;transition:var(--t);}
+.wf-btn:hover,.wf-btn.active{background:var(--red);color:var(--white);border-color:var(--red);}
+.works-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:20px;}
+.work-card{background:var(--white);border:1px solid var(--border-light);border-radius:var(--r);overflow:hidden;transition:var(--t);}
+.work-card:hover{border-color:var(--red-border);box-shadow:var(--shadow-lg);transform:translateY(-4px);}
+.work-thumb{aspect-ratio:16/10;background:linear-gradient(135deg,var(--cream),var(--border));position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;}
+.work-thumb svg{width:60px;height:60px;color:var(--warm);}
+.work-overlay{position:absolute;inset:0;background:rgba(26,22,20,0.65);display:flex;align-items:center;justify-content:center;opacity:0;transition:var(--t);}
+.work-card:hover .work-overlay{opacity:1;}
+.work-overlay span{font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:white;}
+.work-body{padding:20px 24px;}
+.work-tag{font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--red);margin-bottom:8px;}
+.work-body h3{font-family:var(--font-display);font-size:18px;font-weight:700;margin-bottom:8px;}
+.work-body p{font-size:13px;color:var(--mid);line-height:1.65;}
+.work-meta{display:flex;gap:18px;margin-top:14px;padding-top:14px;border-top:1px solid var(--border-light);}
+.work-meta span{font-size:11px;color:var(--stone);display:flex;align-items:center;gap:5px;}
+.work-meta svg{width:11px;height:11px;}
+
+/* ── CHI SIAMO ── */
+.about-split{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+.about-photo{position:relative;}
+.about-photo-main{aspect-ratio:3/4;background:var(--cream);border-radius:var(--r);overflow:hidden;display:flex;align-items:center;justify-content:center;}
+.about-photo-main svg{width:80px;height:80px;color:var(--warm);}
+.about-badge{position:absolute;bottom:-16px;right:-16px;background:var(--red);color:white;border-radius:var(--r);padding:20px 24px;text-align:center;box-shadow:var(--shadow-red);}
+.about-badge .n{font-family:var(--font-display);font-size:38px;font-weight:800;line-height:1;}
+.about-badge .l{font-size:10px;font-weight:500;opacity:0.85;letter-spacing:1px;text-transform:uppercase;margin-top:2px;}
+.about-badge-2{position:absolute;top:24px;left:-16px;background:var(--white);border:1px solid var(--border-light);border-radius:var(--r);padding:14px 18px;display:flex;align-items:center;gap:10px;box-shadow:var(--shadow-md);}
+.about-badge-2 svg{color:var(--red);width:20px;height:20px;}
+.about-badge-2 span{font-size:12px;font-weight:600;color:var(--ink);}
+.cert-strip{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;padding-top:24px;border-top:1px solid var(--border-light);}
+.cert-pill{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:500;color:var(--mid);background:var(--bg);border:1px solid var(--border-light);border-radius:20px;padding:5px 12px;}
+.cert-pill::before{content:'✓';color:var(--red);font-weight:700;font-size:11px;}
+
+/* ── SERVICES DETAIL ── */
+.svc-detail{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;padding:64px 0;border-bottom:1px solid var(--border-light);}
+.svc-detail:last-child{border-bottom:none;}
+.svc-detail.rev{direction:rtl;}
+.svc-detail.rev>*{direction:ltr;}
+.svc-detail-vis{aspect-ratio:4/3;background:var(--cream);border-radius:var(--r);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;}
+.svc-detail-vis svg{width:90px;height:90px;color:var(--warm);}
+.svc-detail-vis .tag{position:absolute;bottom:16px;left:16px;background:var(--red);color:white;font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:6px 12px;border-radius:var(--r);}
+.svc-detail-content .eyebrow{margin-bottom:12px;}
+.svc-detail-content h2{margin-bottom:16px;}
+.svc-detail-content>p{font-size:15px;color:var(--mid);line-height:1.8;margin-bottom:24px;}
+.benefit-list{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:28px;}
+.benefit-list li{display:flex;align-items:flex-start;gap:10px;font-size:14px;color:var(--mid);line-height:1.65;}
+.benefit-list li::before{content:'';width:18px;height:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%23B8100A'%3E%3Cpath fill-rule='evenodd' d='M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z'/%3E%3C/svg%3E") center/14px no-repeat;flex-shrink:0;margin-top:2px;}
+
+/* ── FOOTER ── */
+footer{background:var(--ink-2);color:var(--white);padding:72px 0 32px;}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:56px;}
+.ft-brand p{font-size:14px;color:rgba(255,255,255,0.4);line-height:1.75;margin:16px 0 24px;max-width:280px;}
+.ft-social{display:flex;gap:8px;}
+.ft-soc-btn{width:36px;height:36px;border-radius:var(--r);background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,0.4);text-decoration:none;transition:var(--t);}
+.ft-soc-btn:hover{background:var(--red);border-color:var(--red);color:white;}
+.ft-soc-btn svg{width:15px;height:15px;}
+.ft-col h4{font-family:var(--font-body);font-size:10px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:16px;}
+.ft-col ul{list-style:none;display:flex;flex-direction:column;gap:8px;}
+.ft-col ul li a{font-size:14px;color:rgba(255,255,255,0.55);text-decoration:none;transition:var(--t);cursor:pointer;}
+.ft-col ul li a:hover{color:var(--white);padding-left:4px;}
+.ft-contact-line{display:flex;align-items:flex-start;gap:9px;margin-bottom:10px;}
+.ft-contact-line svg{color:var(--red);width:13px;height:13px;flex-shrink:0;margin-top:2px;}
+.ft-contact-line span{font-size:13px;color:rgba(255,255,255,0.5);line-height:1.55;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.07);padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
+.footer-bottom p,.footer-bottom a{font-size:12px;color:rgba(255,255,255,0.3);text-decoration:none;}
+.footer-bottom a:hover{color:rgba(255,255,255,0.6);}
+
+/* ── WHATSAPP FLOAT ── */
+.wa-float{position:fixed;bottom:28px;right:28px;z-index:500;width:56px;height:56px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 24px rgba(37,211,102,0.4);transition:var(--t);text-decoration:none;}
+.wa-float:hover{transform:scale(1.1);box-shadow:0 10px 32px rgba(37,211,102,0.5);}
+.wa-float svg{width:28px;height:28px;color:white;}
+.wa-tooltip{position:absolute;right:68px;top:50%;transform:translateY(-50%);background:var(--ink);color:white;font-size:12px;font-weight:500;white-space:nowrap;padding:6px 12px;border-radius:4px;opacity:0;pointer-events:none;transition:var(--t);}
+.wa-float:hover .wa-tooltip{opacity:1;}
+
+/* ── ANIM ── */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity 0.65s ease,transform 0.65s ease;}
+.reveal.visible{opacity:1;transform:none;}
+.reveal-d1{transition-delay:0.1s;}
+.reveal-d2{transition-delay:0.2s;}
+.reveal-d3{transition-delay:0.3s;}
+.reveal-d4{transition-delay:0.4s;}
+
+/* ── HERO TOP STRIP ── */
+.hero-topbar{position:absolute;top:0;left:0;right:0;background:var(--red);padding:8px 0;z-index:2;}
+.hero-topbar-inner{display:flex;align-items:center;justify-content:center;gap:28px;flex-wrap:wrap;}
+.hero-topbar-item{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:500;color:rgba(255,255,255,0.9);}
+.hero-topbar-item svg{width:13px;height:13px;color:rgba(255,255,255,0.7);}
+.hero-topbar-item a{color:rgba(255,255,255,0.9);text-decoration:none;}
+.hero-topbar-item a:hover{color:var(--white);}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1024px){
+  .footer-top{grid-template-columns:1fr 1fr;}
+  .proc-grid{grid-template-columns:1fr 1fr;gap:32px;}
+  .proc-grid::before{display:none;}
+  .stats-grid{grid-template-columns:1fr 1fr;gap:0;}
+  .stat-item{padding:24px;border-right:none;border-bottom:1px solid rgba(255,255,255,0.15);}
+  .stat-item:nth-child(odd){border-right:1px solid rgba(255,255,255,0.15);}
+  .stat-item:nth-last-child(-n+2){border-bottom:none;}
+  .split,.about-split{grid-template-columns:1fr;gap:48px;}
+  .split.reverse{direction:ltr;}
+  .split-img,.about-photo-main{aspect-ratio:16/9;}
+  .split-accent,.about-badge,.about-badge-2{display:none;}
+  .svc-detail{grid-template-columns:1fr;}
+  .svc-detail.rev{direction:ltr;}
+  .svc-detail-vis{display:none;}
+  .contact-grid{grid-template-columns:1fr;}
+}
+@media(max-width:768px){
+  .section{padding:64px 0;}
+  .nav-links,.nav-actions .nav-tel,.nav-actions .btn-ghost{display:none;}
+  .ham{display:flex;}
+  .hero{padding:96px 0 56px;}
+  .hero-topbar-inner{gap:16px;}
+  .hero-topbar-item:nth-child(2){display:none;}
+  .hero-trust{flex-direction:column;gap:12px;}
+  .hero-actions{flex-direction:column;}
+  .hero-actions .btn{width:100%;justify-content:center;}
+  .footer-top{grid-template-columns:1fr;}
+  .footer-bottom{flex-direction:column;text-align:center;}
+  .form-row{grid-template-columns:1fr;}
+  .cta-band::before{display:none;}
+  .why-grid,.test-grid{grid-template-columns:1fr;}
+  .about-split{grid-template-columns:1fr;}
+  .split-vals{grid-template-columns:1fr;}
+  .works-grid{grid-template-columns:1fr;}
+  .hours-grid{grid-template-columns:1fr;}
+  .proc-grid{grid-template-columns:1fr;}
+}
+@media(max-width:480px){
+  .wrap{padding:0 16px;}
+  .scroll-cue{display:none;}
+}
+</style>
 </head>
 <body>
 
-<!-- TOPBAR -->
-<div class="topbar">
-  <div class="container topbar__inner">
-    <span>📍 Traversa Asproni 7, 09010 Portoscuso (SU)</span>
-    <div class="topbar__links">
-      <a href="tel:+390781000000">📞 0781 000000</a>
-      <a href="mailto:info@deltaimpianti.it">✉️ info@deltaimpianti.it</a>
-    </div>
-  </div>
-</div>
-
-<!-- HEADER -->
-<header class="site-header">
-  <nav class="nav container">
-    <a href="index.html" class="nav__logo">
-      <div class="nav__logo-mark">⚡</div>
-      <div>
-        Delta Impianti
-        <span class="nav__logo-sub">Portoscuso · Sulcis Iglesiente</span>
-      </div>
-    </a>
-    <div class="nav__menu" id="navMenu">
-      <a href="index.html" class="nav__link active">Home</a>
-      <a href="chi-siamo.html" class="nav__link">Chi Siamo</a>
-      <a href="servizi.html" class="nav__link">Servizi</a>
-      <a href="realizzazioni.html" class="nav__link">Realizzazioni</a>
-      <a href="contatti.html" class="nav__link">Contatti</a>
-      <a href="contatti.html" class="btn btn-primary nav__cta">Preventivo</a>
-    </div>
-    <button class="nav__hamburger" id="hamburger" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
-</header>
-<div class="nav__overlay" id="overlay"></div>
-
-<!-- HERO -->
-<section class="hero">
-  <div class="container">
-    <div class="hero__content">
-      <div class="hero__label">⚡ Elettricisti professionali dal 2005</div>
-      <h1>Impianti elettrici professionali a Portoscuso e nel Sulcis Iglesiente</h1>
-      <p class="hero__sub">Installazione e manutenzione di impianti elettrici civili e industriali, fotovoltaico, videosorveglianza e sistemi di sicurezza.</p>
-      <div class="hero__actions">
-        <a href="contatti.html" class="btn btn-primary">🔧 Richiedi Preventivo</a>
-        <a href="servizi.html" class="btn btn-outline" style="border-color:rgba(255,255,255,.5);color:#fff;">I nostri servizi</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- NUMBERS BAR -->
-<div class="numbers-bar">
-  <div class="container numbers-bar__grid">
-    <div class="numbers-bar__item"><strong>+500</strong><span>Impianti installati</span></div>
-    <div class="numbers-bar__item"><strong>20+</strong><span>Anni di esperienza</span></div>
-    <div class="numbers-bar__item"><strong>100%</strong><span>Materiali certificati</span></div>
-    <div class="numbers-bar__item"><strong>24h</strong><span>Assistenza urgente</span></div>
-  </div>
-</div>
-
-<!-- CHI SIAMO HOME -->
-<section class="section">
-  <div class="container why-grid">
-    <div class="why-text">
-      <span class="section-label">Chi siamo</span>
-      <h2>La tua impresa elettrica di fiducia nel Sulcis Iglesiente</h2>
-      <p>Delta Impianti Snc di Boi Stefano e Usai Luca è un'azienda artigiana con sede a Portoscuso, specializzata in impiantistica elettrica civile e industriale. Con oltre vent'anni di esperienza nel territorio del Sulcis Iglesiente, offriamo soluzioni complete, sicure e certificate per abitazioni, aziende e impianti produttivi.</p>
-      <div class="why-list">
-        <div class="why-item"><div class="why-item__icon">🏅</div><div><h4>Personale qualificato</h4><p>Tecnici abilitati con aggiornamento continuo sulle normative CEI.</p></div></div>
-        <div class="why-item"><div class="why-item__icon">📋</div><div><h4>Impianti a norma</h4><p>Ogni lavoro è seguito da dichiarazione di conformità DM 37/08.</p></div></div>
-        <div class="why-item"><div class="why-item__icon">🤝</div><div><h4>Rapporto diretto con il cliente</h4><p>Ascoltiamo le tue esigenze e ti seguiamo dalla progettazione al collaudo.</p></div></div>
-      </div>
-      <a href="chi-siamo.html" class="btn btn-outline" style="margin-top:1.8rem;">Scopri di più</a>
-    </div>
-    <div class="why-image">
-      <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=800&q=80" alt="Tecnico Delta Impianti al lavoro su quadro elettrico a Portoscuso" loading="lazy">
-    </div>
-  </div>
-</section>
-
-<!-- SERVIZI -->
-<section class="section section--alt">
-  <div class="container">
-    <div class="text-center">
-      <span class="section-label">I nostri servizi</span>
-      <h2 class="section-title">Soluzioni complete per ogni esigenza</h2>
-      <p class="section-intro">Dall'installazione alla manutenzione, gestiamo ogni tipo di impianto elettrico e tecnologico per privati e aziende nel Sulcis Iglesiente.</p>
-    </div>
-    <div class="grid-3">
-      <div class="card">
-        <div class="card__icon">⚡</div>
-        <h3>Impianti Elettrici</h3>
-        <p>Installazione e manutenzione di impianti civili e industriali a norma CEI, con dichiarazione di conformità.</p>
-        <a href="servizi.html#elettrici" class="card__link">Scopri →</a>
-      </div>
-      <div class="card">
-        <div class="card__icon">☀️</div>
-        <h3>Fotovoltaico</h3>
-        <p>Progettazione e installazione di impianti fotovoltaici per ridurre i costi energetici e sfruttare gli incentivi.</p>
-        <a href="servizi.html#fotovoltaico" class="card__link">Scopri →</a>
-      </div>
-      <div class="card">
-        <div class="card__icon">📹</div>
-        <h3>Videosorveglianza</h3>
-        <p>Sistemi TVCC e IP per il controllo remoto della tua proprietà, h24 e in full HD.</p>
-        <a href="servizi.html#videosorveglianza" class="card__link">Scopri →</a>
-      </div>
-      <div class="card">
-        <div class="card__icon">🔔</div>
-        <h3>Sistemi di Allarme</h3>
-        <p>Antifurti perimetrali e volumetrici per abitazioni e capannoni, con centrale e app mobile.</p>
-        <a href="servizi.html#allarmi" class="card__link">Scopri →</a>
-      </div>
-      <div class="card">
-        <div class="card__icon">🌐</div>
-        <h3>Reti Dati</h3>
-        <p>Cablaggio strutturato, reti LAN, Wi-Fi aziendale e telefonia IP per uffici e strutture commerciali.</p>
-        <a href="servizi.html#reti" class="card__link">Scopri →</a>
-      </div>
-      <div class="card">
-        <div class="card__icon">📡</div>
-        <h3>Impianti TV</h3>
-        <p>Antenne terrestri, satellitari, impianti centralizzati per condomini e strutture ricettive.</p>
-        <a href="servizi.html#tv" class="card__link">Scopri →</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CTA BANNER -->
-<div class="cta-banner">
-  <div class="container">
-    <h2>Richiedi un preventivo gratuito</h2>
-    <p>Contattaci per un sopralluogo senza impegno. Risposta entro 24 ore.</p>
-    <a href="contatti.html" class="btn btn-white">Contattaci ora</a>
-    <a href="tel:+390781000000" class="btn btn-outline" style="border-color:rgba(255,255,255,.5);color:#fff;margin:.4rem;">📞 Chiama subito</a>
-  </div>
-</div>
-
-<!-- TESTIMONIALS -->
-<section class="section section--alt">
-  <div class="container">
-    <div class="text-center">
-      <span class="section-label">Recensioni clienti</span>
-      <h2 class="section-title">Cosa dicono di noi</h2>
-      <p class="section-intro">La soddisfazione dei nostri clienti nel Sulcis Iglesiente è la nostra ricompensa.</p>
-    </div>
-    <div class="grid-3">
-      <div class="testimonial-card">
-        <div class="stars">★★★★★</div>
-        <p>Professionali e puntuali. Hanno realizzato l'impianto fotovoltaico della nostra azienda in tempi record, con cura e pulizia nel lavoro. Consiglio vivamente.</p>
-        <div class="testimonial-author">
-          <div class="testimonial-avatar">MR</div>
-          <div><strong>Marco Rossi</strong><span>Imprenditore, Carbonia</span></div>
-        </div>
-      </div>
-      <div class="testimonial-card">
-        <div class="stars">★★★★★</div>
-        <p>Ho rifatto tutto l'impianto elettrico di casa e sono rimasto molto soddisfatto. Lavoro impeccabile, prezzi onesti e grande disponibilità. Tornerò sicuramente.</p>
-        <div class="testimonial-author">
-          <div class="testimonial-avatar">AL</div>
-          <div><strong>Anna Lai</strong><span>Privata, Portoscuso</span></div>
-        </div>
-      </div>
-      <div class="testimonial-card">
-        <div class="stars">★★★★★</div>
-        <p>Installazione sistema di videosorveglianza eseguita con competenza. Ci hanno spiegato ogni dettaglio del funzionamento. Ottimo servizio post-vendita.</p>
-        <div class="testimonial-author">
-          <div class="testimonial-avatar">GC</div>
-          <div><strong>Giovanni Corda</strong><span>Titolare, Iglesias</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="section">
-  <div class="container">
-    <div class="text-center">
-      <span class="section-label">FAQ</span>
-      <h2 class="section-title">Domande frequenti</h2>
-      <p class="section-intro">Risposte alle domande più comuni sui nostri servizi di impiantistica elettrica.</p>
-    </div>
-    <div style="max-width:760px;margin:0 auto;">
-      <div class="faq-item">
-        <div class="faq-question">Rilasciate la dichiarazione di conformità dell'impianto?</div>
-        <div class="faq-answer">Sì, ogni impianto realizzato è accompagnato dalla Dichiarazione di Conformità ai sensi del DM 37/08, obbligatoria per legge e indispensabile per stipulare contratti di fornitura energetica.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-question">Lavorate anche in comuni fuori da Portoscuso?</div>
-        <div class="faq-answer">Assolutamente sì. Operiamo in tutto il territorio del Sulcis Iglesiente, inclusi Carbonia, Iglesias, Sant'Antioco, Calasetta, Carloforte e i comuni limitrofi.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-question">Quanto costa un impianto elettrico per una casa?</div>
-        <div class="faq-answer">Il costo dipende dalla metratura, dal numero di punti luce e prese, e dallo stato dell'impianto esistente. Offriamo sopralluogo gratuito e preventivo dettagliato senza impegno.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-question">Installate impianti fotovoltaici con accumulo?</div>
-        <div class="faq-answer">Sì, installiamo sistemi fotovoltaici con e senza accumulo (batterie), ti aiutiamo a scegliere la soluzione più adatta al tuo consumo e ti supportiamo nella gestione degli incentivi statali.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-question">Fate manutenzione di impianti esistenti?</div>
-        <div class="faq-answer">Sì, offriamo servizi di manutenzione ordinaria e straordinaria per impianti civili e industriali, con interventi programmati o su chiamata urgente.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTATTI RAPIDI -->
-<section class="section section--alt">
-  <div class="container">
-    <div class="text-center" style="margin-bottom:3rem;">
-      <span class="section-label">Dove siamo</span>
-      <h2 class="section-title">Contattaci</h2>
-      <p class="section-intro">Siamo a Portoscuso, nel cuore del Sulcis Iglesiente. Raggiungici o scrivici per qualsiasi informazione.</p>
-    </div>
-    <div class="contact-grid">
-      <div class="contact-info">
-        <div class="contact-item">
-          <div class="contact-item__icon">📍</div>
-          <div><h4>Indirizzo</h4><p>Traversa Asproni 7<br>09010 Portoscuso (SU), Sardegna</p></div>
-        </div>
-        <div class="contact-item">
-          <div class="contact-item__icon">📞</div>
-          <div><h4>Telefono</h4><p><a href="tel:+390781000000">0781 000000</a></p></div>
-        </div>
-        <div class="contact-item">
-          <div class="contact-item__icon">✉️</div>
-          <div><h4>Email</h4><p><a href="mailto:info@deltaimpianti.it">info@deltaimpianti.it</a></p></div>
-        </div>
-        <a href="contatti.html" class="btn btn-primary" style="text-align:center;">Richiedi sopralluogo gratuito</a>
-      </div>
-      <div class="map-wrapper">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3089.0!2d8.3886!3d39.2096!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMznCsDEyJzM0LjYiTiA4wrAyMyczMC4yIkU!5e0!3m2!1sit!2sit!4v1620000000000!5m2!1sit!2sit" allowfullscreen="" loading="lazy" title="Delta Impianti Snc - Portoscuso"></iframe>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="container footer__grid">
-    <div class="footer__brand">
-      <h3>⚡ Delta Impianti Snc</h3>
-      <p>Di Boi Stefano e Usai Luca. Impiantistica elettrica civile e industriale, fotovoltaico, videosorveglianza e sistemi di sicurezza nel Sulcis Iglesiente.</p>
-      <div class="footer__social">
-        <a href="#" aria-label="Facebook">f</a>
-        <a href="#" aria-label="Instagram">in</a>
-        <a href="https://wa.me/39000000000" aria-label="WhatsApp">w</a>
-      </div>
-    </div>
-    <div>
-      <h4>Navigazione</h4>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="chi-siamo.html">Chi Siamo</a></li>
-        <li><a href="servizi.html">Servizi</a></li>
-        <li><a href="realizzazioni.html">Realizzazioni</a></li>
-        <li><a href="contatti.html">Contatti</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Servizi</h4>
-      <ul>
-        <li><a href="servizi.html#elettrici">Impianti Elettrici</a></li>
-        <li><a href="servizi.html#fotovoltaico">Fotovoltaico</a></li>
-        <li><a href="servizi.html#videosorveglianza">Videosorveglianza</a></li>
-        <li><a href="servizi.html#allarmi">Sistemi Allarme</a></li>
-        <li><a href="servizi.html#reti">Reti Dati</a></li>
-        <li><a href="servizi.html#tv">Impianti TV</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Contatti</h4>
-      <ul class="footer__contact">
-        <li>📍 Traversa Asproni 7, Portoscuso (SU)</li>
-        <li>📞 <a href="tel:+390781000000" style="color:rgba(255,255,255,.7);">0781 000000</a></li>
-        <li>✉️ <a href="mailto:info@deltaimpianti.it" style="color:rgba(255,255,255,.7);">info@deltaimpianti.it</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="container footer__bottom">
-    <span>© 2025 Delta Impianti Snc di Boi Stefano e Usai Luca – P.IVA 00000000000</span>
-    <span><a href="#">Privacy Policy</a> · <a href="#">Cookie Policy</a></span>
-  </div>
-  <div class="footer-red-line"></div>
-</footer>
-
-<!-- WHATSAPP FLOAT -->
-<a href="https://wa.me/39000000000?text=Ciao!%20Vorrei%20richiedere%20un%20preventivo." class="whatsapp-float" target="_blank" aria-label="Contattaci su WhatsApp">
-  💬
+<!-- WHATSAPP -->
+<a href="https://wa.me/390781509000?text=Salve%2C%20vorrei%20richiedere%20un%20preventivo." class="wa-float" target="_blank" rel="noopener" aria-label="Scrivici su WhatsApp">
+  <div class="wa-tooltip">Scrivici su WhatsApp</div>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.004 2C6.477 2 2 6.478 2 12.004c0 1.77.463 3.43 1.27 4.875L2 22l5.266-1.243A9.958 9.958 0 0012.004 22C17.53 22 22 17.522 22 12.004 22 6.477 17.53 2 12.004 2zm0 18.167a8.145 8.145 0 01-4.151-1.136l-.298-.177-3.124.737.777-3.018-.194-.31A8.149 8.149 0 013.838 12c0-4.508 3.659-8.167 8.167-8.167 4.508 0 8.167 3.659 8.167 8.167 0 4.509-3.659 8.167-8.168 8.167z"/></svg>
 </a>
 
+<!-- NAVBAR -->
+<nav class="navbar at-top" id="navbar">
+  <div class="nav-inner">
+    <a class="logo" onclick="go('home')">
+      <svg class="logo-mark" viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="21,3 39,39 3,39" fill="none" stroke="#B8100A" stroke-width="3" stroke-linejoin="round"/>
+        <polygon points="21,15 31,37 11,37" fill="#B8100A"/>
+      </svg>
+      <div class="logo-text">
+        <span class="logo-name">Delta Impianti</span>
+        <span class="logo-sub">Portoscuso · Sulcis Iglesiente</span>
+      </div>
+    </a>
+    <ul class="nav-links" id="navlinks">
+      <li><a onclick="go('home')" id="nl-home" class="active">Home</a></li>
+      <li><a onclick="go('about')" id="nl-about">Chi Siamo</a></li>
+      <li><a onclick="go('services')" id="nl-services">Servizi</a></li>
+      <li><a onclick="go('works')" id="nl-works">Realizzazioni</a></li>
+      <li><a onclick="go('contacts')" id="nl-contacts">Contatti</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="tel:+390781509000" class="nav-tel">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.65 3.36 2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        0781 509000
+      </a>
+      <a class="btn btn-ghost" onclick="go('contacts')">Preventivo Gratuito</a>
+    </div>
+    <button class="ham" id="ham" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mob-menu" id="mobmenu">
+    <a onclick="go('home');closeMenu()">Home</a>
+    <a onclick="go('about');closeMenu()">Chi Siamo</a>
+    <a onclick="go('services');closeMenu()">Servizi</a>
+    <a onclick="go('works');closeMenu()">Realizzazioni</a>
+    <a onclick="go('contacts');closeMenu()">Contatti</a>
+    <a class="btn btn-red" onclick="go('contacts');closeMenu()">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+      Richiedi Preventivo Gratuito
+    </a>
+  </div>
+</nav>
+
+<!-- ══════════════════ HOME ══════════════════ -->
+<div class="page active" id="page-home">
+
+  <section class="hero">
+    <!-- Top info bar -->
+    <div class="hero-topbar">
+      <div class="wrap hero-topbar-inner">
+        <div class="hero-topbar-item">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.65 3.36 2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <a href="tel:+390781509000">0781 509000</a>
+        </div>
+        <div class="hero-topbar-item">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <a href="mailto:info@deltaimpianti.it">info@deltaimpianti.it</a>
+        </div>
+        <div class="hero-topbar-item">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Lun–Ven 08:00–18:00 · Sab 08:00–13:00
+        </div>
+      </div>
+    </div>
+    <div class="hero-canvas">
+      <div class="hero-grid"></div>
+      <div class="hero-stripe"></div>
+    </div>
+    <div class="wrap hero-content">
+      <div class="hero-eyebrow">
+        <div class="hero-eyebrow-line"></div>
+        <span class="hero-eyebrow-text">Elettricisti a Portoscuso e Sulcis Iglesiente</span>
+      </div>
+      <h1 class="display">Impianti elettrici<br><em>professionali</em><br>a Portoscuso</h1>
+      <p class="hero-sub">Installazione, manutenzione e sistemi tecnologici per abitazioni, aziende e attività commerciali nel Sulcis Iglesiente.</p>
+      <div class="hero-actions">
+        <a class="btn btn-red" onclick="go('contacts')">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          Richiedi Preventivo Gratuito
+        </a>
+        <a class="btn btn-outline-white" href="tel:+390781509000">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.65 3.36 2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Chiama Ora
+        </a>
+        <a class="btn btn-outline-white" onclick="go('contacts')">Richiedi Sopralluogo</a>
+      </div>
+      <div class="hero-trust">
+        <div class="hero-trust-item">Esperienza nel settore</div>
+        <div class="hero-trust-item">Interventi rapidi</div>
+        <div class="hero-trust-item">Materiali certificati</div>
+        <div class="hero-trust-item">Impianti a norma CEI</div>
+        <div class="hero-trust-item">Assistenza tecnica</div>
+        <div class="hero-trust-item">Preventivo gratuito</div>
+      </div>
+    </div>
+    <div class="scroll-cue" onclick="document.getElementById('trust-section').scrollIntoView({behavior:'smooth'})">
+      <div class="scroll-cue-line"></div>
+      <span class="scroll-cue-label">Scorri</span>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar" id="trust-section">
+    <div class="wrap trust-bar-inner">
+      <div class="trust-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Impianti Certificati CEI 64-8</div>
+      <div class="trust-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>D.M. 37/2008 – Dichiarazione di Conformità</div>
+      <div class="trust-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Intervento Rapido</div>
+      <div class="trust-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>Preventivo Gratuito e Trasparente</div>
+      <div class="trust-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Azienda Locale del Territorio</div>
+    </div>
+  </div>
+
+  <!-- CHI SIAMO (brief) -->
+  <section class="section section-white">
+    <div class="wrap">
+      <div class="split">
+        <div class="split-visual">
+          <div class="split-img">
+            <div class="split-img-inner">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+          </div>
+          <div class="split-accent"><span class="acc-num">15+</span><span class="acc-label">anni di esperienza</span></div>
+        </div>
+        <div class="split-content reveal">
+          <div class="eyebrow">Chi Siamo</div>
+          <h2 class="h2">Un'azienda locale al<br>servizio del Sulcis</h2>
+          <p>Delta Impianti Snc è un'impresa fondata da <strong>Boi Stefano</strong> e <strong>Usai Luca</strong>, due elettricisti professionisti con radici nel territorio del Sulcis Iglesiente.</p>
+          <p>Realizziamo e manuteniamo impianti elettrici civili e industriali, sistemi fotovoltaici, videosorveglianza, allarmi e reti dati. Ogni lavoro viene consegnato certificato, a norma e con garanzia.</p>
+          <div class="split-vals">
+            <div class="sv-item"><div class="sv-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div class="sv-text"><h4>Professionalità</h4><p>Ogni impianto a norma CEI e D.M. 37/2008.</p></div></div>
+            <div class="sv-item"><div class="sv-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div class="sv-text"><h4>Sicurezza</h4><p>Materiali certificati, impianti garantiti.</p></div></div>
+            <div class="sv-item"><div class="sv-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg></div><div class="sv-text"><h4>Tecnologia</h4><p>Soluzioni moderne, dal fotovoltaico alla domotica.</p></div></div>
+            <div class="sv-item"><div class="sv-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div class="sv-text"><h4>Puntualità</h4><p>Rispettiamo i tempi e il tuo spazio di lavoro.</p></div></div>
+          </div>
+          <a class="btn btn-red" onclick="go('about')">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            Scopri la nostra storia
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats-strip">
+    <div class="wrap">
+      <div class="stats-grid">
+        <div class="stat-item"><span class="stat-n">15+</span><span class="stat-l">Anni di attività</span></div>
+        <div class="stat-item"><span class="stat-n">500+</span><span class="stat-l">Impianti realizzati</span></div>
+        <div class="stat-item"><span class="stat-n">100%</span><span class="stat-l">Lavori certificati</span></div>
+        <div class="stat-item"><span class="stat-n">9</span><span class="stat-l">Tipologie di servizi</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVIZI -->
+  <section class="section">
+    <div class="wrap">
+      <div class="sh center reveal">
+        <div class="eyebrow">I Nostri Servizi</div>
+        <h2 class="h2">Soluzioni complete<br>per ogni esigenza</h2>
+        <p>Dalla progettazione all'installazione, dalla manutenzione ai sistemi tecnologici più avanzati.</p>
+      </div>
+      <div class="svc-grid">
+        <div class="svc-card reveal">
+          <div class="svc-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+          <h3>Impianti Elettrici</h3>
+          <p>Installazione e manutenzione di impianti elettrici civili e industriali a norma CEI. Dichiarazione di conformità inclusa.</p>
+          <a class="svc-link" onclick="go('services')">Scopri di più <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+        <div class="svc-card reveal reveal-d1">
+          <div class="svc-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></div>
+          <h3>Impianti Fotovoltaici</h3>
+          <p>Progettazione e installazione chiavi in mano. Sistemi di accumulo, monitoraggio da remoto e pratiche GSE.</p>
+          <a class="svc-link" onclick="go('services')">Scopri di più <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+        <div class="svc-card reveal reveal-d2">
+          <div class="svc-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 10l4.553-2.069A1 1 0 0 1 21 8.845v6.308a1 1 0 0 1-1.447.894L15 14M3 8a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2z"/></svg></div>
+          <h3>Videosorveglianza</h3>
+          <p>Sistemi TVCC con telecamere HD e 4K. Visione notturna, registrazione continua e accesso da smartphone.</p>
+          <a class="svc-link" onclick="go('services')">Scopri di più <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+        <div class="svc-card reveal reveal-d3">
+          <div class="svc-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3>Sistemi di Allarme</h3>
+          <p>Antintrusione per abitazioni e aziende. Rilevatori di movimento, sensori perimetrali e notifiche in tempo reale.</p>
+          <a class="svc-link" onclick="go('services')">Scopri di più <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+        <div class="svc-card reveal">
+          <div class="svc-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+          <h3>Reti Dati e Wi-Fi</h3>
+          <p>Reti LAN strutturate Cat.6, Wi-Fi mesh professionale, trasmissione dati fibra intra-edificio.</p>
+          <a class="svc-link" onclick="go('services')">Scopri di più <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+        <div class="svc-card reveal reveal-d1">
+          <div class="svc-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+          <h3>Impianti TV e Telefonia</h3>
+          <p>Antenne digitali, impianti satellitari, telefonia VoIP e centralini. Soluzioni per casa e ufficio.</p>
+          <a class="svc-link" onclick="go('services')">Scopri di più <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:40px;">
+        <a class="btn btn-outline" onclick="go('services')">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+          Vedi tutti i servizi
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERCHÉ SCEGLIERCI -->
+  <section class="section section-cream">
+    <div class="wrap">
+      <div class="sh center reveal">
+        <div class="eyebrow">Perché Sceglierci</div>
+        <h2 class="h2">I nostri punti<br>di forza</h2>
+        <p>Scegliere Delta Impianti significa affidarsi a professionisti locali che conoscono il territorio e lavorano con dedizione.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <div class="why-card-top"><div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><span class="why-num">01</span></div>
+          <h3>Esperienza Comprovata</h3>
+          <p>Oltre 15 anni di attività nel Sulcis Iglesiente. Centinaia di impianti realizzati, dalle abitazioni agli stabilimenti industriali.</p>
+        </div>
+        <div class="why-card reveal reveal-d1">
+          <div class="why-card-top"><div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div><span class="why-num">02</span></div>
+          <h3>Professionalità Totale</h3>
+          <p>Ogni impianto è certificato secondo le normative CEI e accompagnato dalla Dichiarazione di Conformità D.M. 37/2008.</p>
+        </div>
+        <div class="why-card reveal reveal-d2">
+          <div class="why-card-top"><div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/></svg></div><span class="why-num">03</span></div>
+          <h3>Tecnologia Avanzata</h3>
+          <p>Utilizziamo componenti di primarie marche europee e soluzioni tecnologiche moderne, dal fotovoltaico alla domotica.</p>
+        </div>
+        <div class="why-card reveal reveal-d3">
+          <div class="why-card-top"><div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07"/></svg></div><span class="why-num">04</span></div>
+          <h3>Affidabilità e Assistenza</h3>
+          <p>Non spariscono dopo il lavoro. Siamo sempre disponibili per manutenzione, assistenza post-installazione e interventi urgenti.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESSO -->
+  <section class="section section-white">
+    <div class="wrap">
+      <div class="sh center reveal">
+        <div class="eyebrow">Come Lavoriamo</div>
+        <h2 class="h2">Il nostro processo<br>in 4 fasi</h2>
+      </div>
+      <div class="proc-grid">
+        <div class="proc-item reveal">
+          <div class="proc-num-wrap"><div class="proc-num">01</div></div>
+          <h3>Sopralluogo Gratuito</h3>
+          <p>Veniamo da te per analizzare le esigenze, valutare l'ambiente e capire le tue necessità specifiche. Senza impegno.</p>
+        </div>
+        <div class="proc-item reveal reveal-d1">
+          <div class="proc-num-wrap"><div class="proc-num">02</div></div>
+          <h3>Preventivo Chiaro</h3>
+          <p>Forniamo un preventivo dettagliato e trasparente. Nessun costo nascosto. Prezzi onesti con materiali di qualità.</p>
+        </div>
+        <div class="proc-item reveal reveal-d2">
+          <div class="proc-num-wrap"><div class="proc-num">03</div></div>
+          <h3>Installazione Professionale</h3>
+          <p>Il nostro team interviene con precisione, rispettando i tempi concordati e l'ambiente di lavoro.</p>
+        </div>
+        <div class="proc-item reveal reveal-d3">
+          <div class="proc-num-wrap"><div class="proc-num">04</div></div>
+          <h3>Certificazione e Garanzia</h3>
+          <p>Consegniamo tutta la documentazione prevista dalla legge e forniamo garanzia sulle installazioni realizzate.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <div class="cta-band">
+    <div class="wrap">
+      <div class="cta-inner">
+        <div>
+          <h2>Richiedi il tuo<br>preventivo gratuito</h2>
+          <p>Sopralluogo gratuito e preventivo senza impegno in tutto il Sulcis Iglesiente. Risposta entro 24 ore.</p>
+        </div>
+        <div class="cta-btns">
+          <a class="btn btn-outline-white" onclick="go('contacts')">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Richiedi Preventivo
+          </a>
+          <a class="btn" href="tel:+390781509000" style="background:var(--red);color:white;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.65 3.36 2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Chiama Ora
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TESTIMONIANZE -->
+  <section class="section">
+    <div class="wrap">
+      <div class="sh center reveal">
+        <div class="eyebrow">Clienti Soddisfatti</div>
+        <h2 class="h2">Cosa dicono<br>di noi</h2>
+      </div>
+      <div class="test-grid">
+        <div class="test-card reveal">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-quote">"Lavoro eccellente per l'impianto fotovoltaico. Professionali, puntuali e molto cortesi. L'impianto funziona perfettamente e il risparmio in bolletta è notevole."</p>
+          <div class="test-author"><div class="test-avatar">MR</div><div><div class="test-name">Mario Rosas</div><div class="test-loc">Portoscuso – Fotovoltaico</div></div></div>
+        </div>
+        <div class="test-card reveal reveal-d1">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-quote">"Rifacimento completo dell'impianto elettrico del nostro locale. Lavoro impeccabile, rispetto dei tempi e prezzi onesti. Li consiglio a tutti."</p>
+          <div class="test-author"><div class="test-avatar">AC</div><div><div class="test-name">Anna Carboni</div><div class="test-loc">Carbonia – Impianto Commerciale</div></div></div>
+        </div>
+        <div class="test-card reveal reveal-d2">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-quote">"Sistema di videosorveglianza installato in tempi record. Tutto funziona alla perfezione. Posso controllare la casa dal telefono ovunque mi trovi."</p>
+          <div class="test-author"><div class="test-avatar">GL</div><div><div class="test-name">Giovanni Lai</div><div class="test-loc">Iglesias – Videosorveglianza</div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-cream">
+    <div class="wrap">
+      <div class="sh center reveal">
+        <div class="eyebrow">FAQ</div>
+        <h2 class="h2">Domande frequenti</h2>
+      </div>
+      <div class="faq-wrap">
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">Quanto costa installare un impianto elettrico?</span><div class="faq-toggle">+</div></div>
+          <div class="faq-a"><div class="faq-a-inner">Il costo dipende dalla dimensione dell'immobile, dalla tipologia di impianto e dai materiali scelti. Per questo motivo offriamo sempre un sopralluogo e un preventivo gratuiti. Contattateci per una stima personalizzata senza impegno.</div></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">I vostri impianti sono certificati e a norma?</span><div class="faq-toggle">+</div></div>
+          <div class="faq-a"><div class="faq-a-inner">Sì, assolutamente. Tutti gli impianti vengono realizzati secondo le normative CEI 64-8 vigenti. Al termine di ogni lavoro rilasciamo la Dichiarazione di Conformità ai sensi del D.M. 37/2008, documento obbligatorio per legge.</div></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">In quali zone operate?</span><div class="faq-toggle">+</div></div>
+          <div class="faq-a"><div class="faq-a-inner">Operiamo in tutto il Sulcis Iglesiente: Portoscuso, Carbonia, Iglesias, Sant'Antioco, Calasetta, Carloforte, Gonnesa, Teulada e comuni limitrofi. Contattateci per verificare la disponibilità nella vostra zona.</div></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">Quanto tempo ci vuole per installare un impianto fotovoltaico?</span><div class="faq-toggle">+</div></div>
+          <div class="faq-a"><div class="faq-a-inner">L'installazione fisica di un impianto residenziale richiede generalmente 1–3 giorni lavorativi. L'iter completo, incluse le pratiche burocratiche e la connessione alla rete GSE, può richiedere 4–8 settimane.</div></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)"><span class="faq-q-text">Eseguite interventi di emergenza o guasti?</span><div class="faq-toggle">+</div></div>
+          <div class="faq-a"><div class="faq-a-inner">Sì, gestiamo interventi urgenti per guasti elettrici, black-out o problemi di sicurezza. Contattateci telefonicamente per valutare la disponibilità e i tempi di intervento.</div></div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:40px;">
+        <a class="btn btn-red" onclick="go('contacts')">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          Hai altre domande? Contattaci
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATTI RAPIDI -->
+  <section class="section section-white">
+    <div class="wrap">
+      <div class="sh center reveal">
+        <div class="eyebrow">Contattaci</div>
+        <h2 class="h2">Come trovarci</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;">
+        <div class="why-card" style="text-align:center;cursor:default;">
+          <div style="display:flex;justify-content:center;margin-bottom:16px;"><div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.65 3.36 2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div></div>
+          <div style="font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--stone);margin-bottom:6px;">Telefono</div>
+          <a href="tel:+390781509000" style="font-size:20px;font-weight:700;color:var(--ink);text-decoration:none;font-family:var(--font-display);">0781 509000</a>
+        </div>
+        <div class="why-card" style="text-align:center;cursor:default;">
+          <div style="display:flex;justify-content:center;margin-bottom:16px;"><div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div></div>
+          <div style="font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--stone);margin-bottom:6px;">Email</div>
+          <a href="mailto:info@deltaimpianti.it" style="font-size:16px;font-weight:600;color:var(--ink);text-decoration:none;">info@deltaimpianti.it</a>
+        </div>
+        <div class="why-card" style="text-align:center;cursor:default;">
+          <div style="display:flex;justify-content:center;margin-bottom:16px;"><div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div></div>
+          <div style="font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--stone);margin-bottom:6px;">Sede</div>
+          <p style="font-size:15px;font-weight:500;color:var(--ink);margin:0;">Traversa Asproni 7<br>09010 Portoscuso (SU)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /home -->
+
+<!-- ══════════════════ CHI SIAMO ══════════════════ -->
+<div class="page" id="page-about">
+  <div style="padding-top:72px;">
+    <section style="background:var(--ink-2);padding:80px 0 64px;position:relative;overflow:hidden;">
+      <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.015) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.015) 1px,transparent 1px);background-size:64px 64px;"></div>
+      <div class="wrap" style="position:relative;">
+        <div class="eyebrow" style="color:var(--red);">Chi Siamo</div>
+        <h1 class="display" style="color:var(--white);margin-bottom:20px;">Delta Impianti Snc<br><em style="color:var(--red-light);">la nostra storia</em></h1>
+        <p class="lead" style="color:rgba(255,255,255,0.55);max-width:600px;">Un'impresa nata dalla passione per l'elettrotecnica e dall'amore per il territorio del Sulcis Iglesiente.</p>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="wrap">
+        <div class="about-split">
+          <div class="about-photo">
+            <div class="about-photo-main">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <div class="about-badge"><span class="n">15+</span><span class="l">Anni di attività</span></div>
+            <div class="about-badge-2"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>Impianti Certificati</span></div>
+          </div>
+          <div class="reveal">
+            <div class="eyebrow">La Nostra Impresa</div>
+            <h2 class="h2">Boi Stefano e Usai Luca:<br>artigiani del territorio</h2>
+            <p style="font-size:16px;color:var(--mid);line-height:1.8;margin-bottom:14px;">Delta Impianti Snc nasce dalla volontà di <strong style="color:var(--ink);">Boi Stefano</strong> e <strong style="color:var(--ink);">Usai Luca</strong> di mettere la propria esperienza tecnica al servizio della comunità locale.</p>
+            <p style="font-size:16px;color:var(--mid);line-height:1.8;margin-bottom:14px;">Siamo un'impresa artigiana a conduzione familiare, ma con le competenze e la dotazione strumentale di una grande azienda. Ogni progetto è curato personalmente dai titolari.</p>
+            <p style="font-size:16px;color:var(--mid);line-height:1.8;margin-bottom:28px;">Operiamo principalmente a Portoscuso e in tutto il Sulcis Iglesiente, servendo privati, imprese e realtà industriali con la stessa cura e dedizione.</p>
+            <div class="cert-strip">
+              <div class="cert-pill">Abilitati D.M. 37/2008</div>
+              <div class="cert-pill">Norme CEI 64-8</div>
+              <div class="cert-pill">INPS e INAIL in regola</div>
+              <div class="cert-pill">Camera di Commercio</div>
+              <div class="cert-pill">Garanzia sui lavori</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="stats-strip">
+      <div class="wrap">
+        <div class="stats-grid">
+          <div class="stat-item"><span class="stat-n">15+</span><span class="stat-l">anni di esperienza</span></div>
+          <div class="stat-item"><span class="stat-n">500+</span><span class="stat-l">impianti realizzati</span></div>
+          <div class="stat-item"><span class="stat-n">100%</span><span class="stat-l">lavori certificati</span></div>
+          <div class="stat-item"><span class="stat-n">9</span><span class="stat-l">servizi offerti</span></div>
+        </div>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="sh center reveal">
+          <div class="eyebrow">I Nostri Valori</div>
+          <h2 class="h2">Come lavoriamo<br>ogni giorno</h2>
+        </div>
+        <div class="why-grid">
+          <div class="why-card reveal"><div class="why-card-top"><div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><span class="why-num">01</span></div><h3>Sicurezza Prima di Tutto</h3><p>La sicurezza elettrica non è negoziabile. Ogni impianto è progettato con la massima attenzione alla norma e alla protezione delle persone.</p></div>
+          <div class="why-card reveal reveal-d1"><div class="why-card-top"><div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div><span class="why-num">02</span></div><h3>Trasparenza Totale</h3><p>I prezzi che dichiariamo sono quelli che pagate. Nessuna sorpresa, nessun costo nascosto. La nostra reputazione si costruisce sulla fiducia.</p></div>
+          <div class="why-card reveal reveal-d2"><div class="why-card-top"><div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><span class="why-num">03</span></div><h3>Radici nel Territorio</h3><p>Siamo sardi, siamo del Sulcis. Lavoriamo per la nostra comunità con orgoglio, conoscendo le esigenze locali meglio di chiunque altro.</p></div>
+          <div class="why-card reveal reveal-d3"><div class="why-card-top"><div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg></div><span class="why-num">04</span></div><h3>Aggiornamento Continuo</h3><p>Il settore evolve rapidamente. Investiamo in formazione continua per offrire sempre le soluzioni più moderne e sicure.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta-band">
+      <div class="wrap"><div class="cta-inner">
+        <div><h2>Vuoi lavorare con noi?<br>Richiedici un preventivo</h2><p>Sopralluogo gratuito, risposta entro 24 ore.</p></div>
+        <div class="cta-btns">
+          <a class="btn btn-outline-white" onclick="go('contacts')">Contattaci Subito</a>
+          <a class="btn" href="tel:+390781509000" style="background:var(--red);color:white;">Chiama Ora</a>
+        </div>
+      </div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ SERVIZI ══════════════════ -->
+<div class="page" id="page-services">
+  <div style="padding-top:72px;">
+    <section style="background:var(--ink-2);padding:80px 0 64px;position:relative;overflow:hidden;">
+      <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.015) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.015) 1px,transparent 1px);background-size:64px 64px;"></div>
+      <div class="wrap" style="position:relative;">
+        <div class="eyebrow" style="color:var(--red);">Servizi</div>
+        <h1 class="display" style="color:var(--white);margin-bottom:20px;">Soluzioni complete<br><em style="color:var(--red-light);">per ogni esigenza</em></h1>
+        <p class="lead" style="color:rgba(255,255,255,0.55);max-width:600px;">Dalla progettazione all'installazione, dalla manutenzione ai sistemi tecnologici più avanzati. Delta Impianti è il tuo partner a 360°.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="svc-detail">
+          <div class="svc-detail-vis"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><div class="tag">Residenziale</div></div>
+          <div class="svc-detail-content reveal">
+            <div class="eyebrow">Impianti Civili</div>
+            <h2 class="h2">Impianti Elettrici Civili</h2>
+            <p>Realizziamo impianti elettrici per abitazioni nuove e ristrutturazioni. Ogni impianto è progettato su misura, eseguito a regola d'arte e corredato da dichiarazione di conformità.</p>
+            <ul class="benefit-list">
+              <li><span>Progettazione personalizzata per ogni tipologia di immobile</span></li>
+              <li><span>Impianti conformi CEI 64-8 con rilascio dichiarazione di conformità</span></li>
+              <li><span>Installazione di quadri elettrici moderni e sicuri</span></li>
+              <li><span>Cablaggio strutturato e predisposizione domotica</span></li>
+              <li><span>Messa a norma di impianti esistenti e verifiche periodiche</span></li>
+            </ul>
+            <a class="btn btn-red" onclick="go('contacts')">Richiedi Preventivo <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+        </div>
+
+        <div class="svc-detail rev">
+          <div class="svc-detail-vis"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/></svg><div class="tag">Industriale</div></div>
+          <div class="svc-detail-content reveal">
+            <div class="eyebrow">Impianti Industriali</div>
+            <h2 class="h2">Impianti Elettrici Industriali</h2>
+            <p>Impianti elettrici per capannoni, stabilimenti produttivi, magazzini e realtà commerciali. Soluzioni robuste per garantire la continuità operativa della tua attività.</p>
+            <ul class="benefit-list">
+              <li><span>Impianti per capannoni e stabilimenti produttivi di ogni dimensione</span></li>
+              <li><span>Quadri di distribuzione BT con protezioni differenziali</span></li>
+              <li><span>Impianti di illuminazione industriale LED ad alta efficienza</span></li>
+              <li><span>Sistemi di messa a terra e protezione contro le sovratensioni</span></li>
+              <li><span>Manutenzione programmata e pronto intervento su guasti</span></li>
+            </ul>
+            <a class="btn btn-red" onclick="go('contacts')">Richiedi Preventivo <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+        </div>
+
+        <div class="svc-detail">
+          <div class="svc-detail-vis"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/></svg><div class="tag">Energie Rinnovabili</div></div>
+          <div class="svc-detail-content reveal">
+            <div class="eyebrow">Fotovoltaico</div>
+            <h2 class="h2">Impianti Fotovoltaici</h2>
+            <p>La Sardegna è tra le regioni italiane con maggiore irraggiamento solare. Un impianto fotovoltaico è un investimento che si ripaga in pochi anni con notevole risparmio in bolletta.</p>
+            <ul class="benefit-list">
+              <li><span>Progettazione e installazione chiavi in mano</span></li>
+              <li><span>Gestione delle pratiche burocratiche e connessione GSE</span></li>
+              <li><span>Sistemi di accumulo con batterie di ultima generazione</span></li>
+              <li><span>Monitoraggio in tempo reale da smartphone e tablet</span></li>
+              <li><span>Consulenza per incentivi fiscali e detrazioni</span></li>
+            </ul>
+            <a class="btn btn-red" onclick="go('contacts')">Richiedi Preventivo <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+        </div>
+
+        <div class="svc-detail rev">
+          <div class="svc-detail-vis"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M15 10l4.553-2.069A1 1 0 0 1 21 8.845v6.308a1 1 0 0 1-1.447.894L15 14M3 8a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2z"/></svg><div class="tag">TVCC · Sicurezza</div></div>
+          <div class="svc-detail-content reveal">
+            <div class="eyebrow">Videosorveglianza</div>
+            <h2 class="h2">Videosorveglianza TVCC</h2>
+            <p>Proteggi la tua proprietà con un sistema di videosorveglianza professionale. Telecamere HD e 4K, visione notturna, registrazione continua e accesso remoto dal tuo smartphone.</p>
+            <ul class="benefit-list">
+              <li><span>Telecamere HD e 4K con visione notturna avanzata</span></li>
+              <li><span>Registrazione su NVR/DVR con cloud backup opzionale</span></li>
+              <li><span>Accesso remoto da smartphone e tablet ovunque ti trovi</span></li>
+              <li><span>Installazione per abitazioni, negozi e aziende</span></li>
+              <li><span>Impianti conformi al Regolamento GDPR sulla privacy</span></li>
+            </ul>
+            <a class="btn btn-red" onclick="go('contacts')">Richiedi Preventivo <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+        </div>
+
+        <div class="svc-detail">
+          <div class="svc-detail-vis"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><div class="tag">Antintrusione</div></div>
+          <div class="svc-detail-content reveal">
+            <div class="eyebrow">Sistemi di Allarme</div>
+            <h2 class="h2">Allarmi Antintrusione</h2>
+            <p>Sistemi di allarme professionali per la protezione di abitazioni, uffici e attività commerciali. Rilevatori di movimento, sensori perimetrali, sirene e notifiche in tempo reale.</p>
+            <ul class="benefit-list">
+              <li><span>Centrali di allarme di ultima generazione wireless e filare</span></li>
+              <li><span>Rilevatori di movimento PIR e sensori su porte e finestre</span></li>
+              <li><span>Notifiche push immediate su smartphone in caso di allarme</span></li>
+              <li><span>Collegamento opzionale con istituto di vigilanza privata</span></li>
+              <li><span>Rilevatori di fumo, gas e sensori alluvione</span></li>
+            </ul>
+            <a class="btn btn-red" onclick="go('contacts')">Richiedi Preventivo <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+        </div>
+
+        <div class="svc-detail rev">
+          <div class="svc-detail-vis"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg><div class="tag">Telecomunicazioni</div></div>
+          <div class="svc-detail-content reveal">
+            <div class="eyebrow">Reti, TV e Telefonia</div>
+            <h2 class="h2">Reti Dati, TV e Telefonia</h2>
+            <p>Reti LAN strutturate, impianti televisivi digitali e satellitari, sistemi di telefonia VoIP. Connettività moderna e affidabile per abitazioni, uffici e aziende.</p>
+            <ul class="benefit-list">
+              <li><span>Reti LAN strutturate Cat.6 e Cat.6A</span></li>
+              <li><span>Impianti televisivi digitali terrestri e satellitari</span></li>
+              <li><span>Sistemi Wi-Fi mesh professionali con access point</span></li>
+              <li><span>Telefonia VoIP e centralini telefonici</span></li>
+              <li><span>Trasmissione dati fibra ottica intra-edificio</span></li>
+            </ul>
+            <a class="btn btn-red" onclick="go('contacts')">Richiedi Preventivo <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta-band">
+      <div class="wrap"><div class="cta-inner">
+        <div><h2>Non trovi il servizio<br>che cerchi?</h2><p>Contattaci e troveremo insieme la soluzione più adatta.</p></div>
+        <div class="cta-btns">
+          <a class="btn btn-outline-white" onclick="go('contacts')">Contattaci</a>
+          <a class="btn" href="tel:+390781509000" style="background:var(--red);color:white;">Chiama Ora</a>
+        </div>
+      </div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ REALIZZAZIONI ══════════════════ -->
+<div class="page" id="page-works">
+  <div style="padding-top:72px;">
+    <section style="background:var(--ink-2);padding:80px 0 64px;position:relative;overflow:hidden;">
+      <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.015) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.015) 1px,transparent 1px);background-size:64px 64px;"></div>
+      <div class="wrap" style="position:relative;">
+        <div class="eyebrow" style="color:var(--red);">Portfolio</div>
+        <h1 class="display" style="color:var(--white);margin-bottom:20px;">Le nostre<br><em style="color:var(--red-light);">realizzazioni</em></h1>
+        <p class="lead" style="color:rgba(255,255,255,0.55);max-width:600px;">Una selezione dei lavori realizzati nel Sulcis Iglesiente. Ogni progetto è la dimostrazione del nostro impegno per la qualità.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="works-filter">
+          <button class="wf-btn active" onclick="filterW('all',this)">Tutti</button>
+          <button class="wf-btn" onclick="filterW('elettrico',this)">Impianti Elettrici</button>
+          <button class="wf-btn" onclick="filterW('fotovoltaico',this)">Fotovoltaico</button>
+          <button class="wf-btn" onclick="filterW('sicurezza',this)">Sicurezza</button>
+          <button class="wf-btn" onclick="filterW('dati',this)">Reti e Dati</button>
+        </div>
+        <div class="works-grid" id="wgrid">
+          <div class="work-card" data-cat="elettrico"><div class="work-thumb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><div class="work-overlay"><span>Vedi Dettagli</span></div></div><div class="work-body"><div class="work-tag">Impianto Elettrico Civile</div><h3>Villa Residenziale – Portoscuso</h3><p>Rifacimento completo impianto elettrico per villa di 250 mq. Nuovo quadro, punti luce, prese e cablaggio strutturato.</p><div class="work-meta"><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Portoscuso</span><span>2024</span></div></div></div>
+          <div class="work-card" data-cat="fotovoltaico"><div class="work-thumb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/></svg><div class="work-overlay"><span>Vedi Dettagli</span></div></div><div class="work-body"><div class="work-tag">Fotovoltaico</div><h3>Impianto 10 kWp – Carbonia</h3><p>Installazione impianto fotovoltaico da 10 kWp con sistema di accumulo da 10 kWh. Risparmio stimato 80% in bolletta.</p><div class="work-meta"><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Carbonia</span><span>2024</span></div></div></div>
+          <div class="work-card" data-cat="sicurezza"><div class="work-thumb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M15 10l4.553-2.069A1 1 0 0 1 21 8.845v6.308a1 1 0 0 1-1.447.894L15 14M3 8a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2z"/></svg><div class="work-overlay"><span>Vedi Dettagli</span></div></div><div class="work-body"><div class="work-tag">Videosorveglianza TVCC</div><h3>Negozio – Iglesias</h3><p>Sistema TVCC con 8 telecamere 4K, registrazione continua e accesso remoto da app mobile.</p><div class="work-meta"><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Iglesias</span><span>2023</span></div></div></div>
+          <div class="work-card" data-cat="elettrico"><div class="work-thumb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/></svg><div class="work-overlay"><span>Vedi Dettagli</span></div></div><div class="work-body"><div class="work-tag">Impianto Elettrico Industriale</div><h3>Capannone – Portovesme</h3><p>Impianto elettrico completo per capannone di 2.000 mq. Quadri BT, illuminazione LED industriale, impianto di terra.</p><div class="work-meta"><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Portovesme</span><span>2023</span></div></div></div>
+          <div class="work-card" data-cat="dati"><div class="work-thumb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg><div class="work-overlay"><span>Vedi Dettagli</span></div></div><div class="work-body"><div class="work-tag">Rete Dati</div><h3>Uffici – Carbonia</h3><p>Rete LAN Cat.6 per uffici, sistema Wi-Fi mesh con 4 access point e cablaggio voce per 12 postazioni.</p><div class="work-meta"><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Carbonia</span><span>2024</span></div></div></div>
+          <div class="work-card" data-cat="sicurezza"><div class="work-thumb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><div class="work-overlay"><span>Vedi Dettagli</span></div></div><div class="work-body"><div class="work-tag">Sistema di Allarme</div><h3>Villa – Sant'Antioco</h3><p>Allarme perimetrale con sensori su ogni apertura, rilevatori PIR e sirena esterna. Notifiche in tempo reale su app.</p><div class="work-meta"><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Sant'Antioco</span><span>2024</span></div></div></div>
+        </div>
+        <div style="text-align:center;margin-top:48px;">
+          <p style="color:var(--mid);margin-bottom:20px;font-size:15px;">Vuoi che il tuo progetto faccia parte delle nostre realizzazioni?</p>
+          <a class="btn btn-red" onclick="go('contacts')">Richiedi un Preventivo Gratuito <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- ══════════════════ CONTATTI ══════════════════ -->
+<div class="page" id="page-contacts">
+  <div style="padding-top:72px;">
+    <section style="background:var(--ink-2);padding:80px 0 64px;position:relative;overflow:hidden;">
+      <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.015) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.015) 1px,transparent 1px);background-size:64px 64px;"></div>
+      <div class="wrap" style="position:relative;">
+        <div class="eyebrow" style="color:var(--red);">Contatti</div>
+        <h1 class="display" style="color:var(--white);margin-bottom:20px;">Richiedi il tuo<br><em style="color:var(--red-light);">preventivo gratuito</em></h1>
+        <p class="lead" style="color:rgba(255,255,255,0.55);max-width:560px;">Compila il modulo o contattaci direttamente. Risponderemo entro 24 ore con un preventivo personalizzato.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="eyebrow">Recapiti</div>
+            <h2 class="h2">Come<br>contattarci</h2>
+            <p>Siamo a tua disposizione per qualsiasi informazione, richiesta di preventivo o sopralluogo.</p>
+            <div class="ci-items">
+              <div class="ci-item"><div class="ci-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.65 3.36 2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><div class="ci-label">Telefono</div><div class="ci-val"><a href="tel:+390781509000">0781 509000</a></div></div></div>
+              <div class="ci-item"><div class="ci-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div><div class="ci-label">Email</div><div class="ci-val"><a href="mailto:info@deltaimpianti.it">info@deltaimpianti.it</a></div></div></div>
+              <div class="ci-item"><div class="ci-ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><div class="ci-label">Indirizzo</div><div class="ci-val"><p>Traversa Asproni 7<br>09010 Portoscuso (SU) – Sardegna</p></div></div></div>
+            </div>
+            <div class="hours-grid">
+              <div class="hour-item"><div class="hour-day">Lunedì – Venerdì</div><div class="hour-time">08:00 – 18:00</div></div>
+              <div class="hour-item"><div class="hour-day">Sabato</div><div class="hour-time">08:00 – 13:00</div></div>
+            </div>
+            <div class="map-box">
+              <div class="map-inner">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <p>Traversa Asproni 7, Portoscuso</p>
+                <a href="https://maps.google.com/?q=Traversa+Asproni+7+Portoscuso+Sardegna" target="_blank" rel="noopener">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Apri su Google Maps
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-box">
+            <h3>Richiedi Preventivo</h3>
+            <p>Compila il modulo e ti ricontatteremo entro 24 ore lavorative.</p>
+            <div id="fbody">
+              <div class="form-row">
+                <div class="fg"><label>Nome *</label><input type="text" id="f-nome" placeholder="Il tuo nome"></div>
+                <div class="fg"><label>Cognome *</label><input type="text" id="f-cog" placeholder="Il tuo cognome"></div>
+              </div>
+              <div class="form-row">
+                <div class="fg"><label>Telefono *</label><input type="tel" id="f-tel" placeholder="Es. 333 1234567"></div>
+                <div class="fg"><label>Email</label><input type="email" id="f-email" placeholder="la@tua.email"></div>
+              </div>
+              <div class="fg"><label>Tipo di servizio *</label>
+                <select id="f-svc">
+                  <option value="">Seleziona il servizio</option>
+                  <option>Impianto elettrico civile</option>
+                  <option>Impianto elettrico industriale</option>
+                  <option>Impianto fotovoltaico</option>
+                  <option>Videosorveglianza TVCC</option>
+                  <option>Sistema di allarme</option>
+                  <option>Impianto TV / Antenna</option>
+                  <option>Rete dati / Wi-Fi</option>
+                  <option>Telefonia / VoIP</option>
+                  <option>Manutenzione impianto esistente</option>
+                  <option>Altro</option>
+                </select>
+              </div>
+              <div class="fg"><label>Comune</label><input type="text" id="f-city" placeholder="Es. Portoscuso, Carbonia, Iglesias…"></div>
+              <div class="fg"><label>Descrivi il tuo progetto</label><textarea id="f-msg" placeholder="Raccontaci le tue esigenze…"></textarea></div>
+              <button class="btn btn-red form-submit" onclick="sendForm()">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                Invia Richiesta di Preventivo
+              </button>
+              <p class="form-note">✓ Risposta entro 24 ore &nbsp;·&nbsp; ✓ Preventivo gratuito &nbsp;·&nbsp; ✓ Senza impegno</p>
+            </div>
+            <div class="form-success" id="fsuccess">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              <h4>Richiesta Inviata!</h4>
+              <p>Grazie per averci contattato. Ti risponderemo entro 24 ore lavorative con un preventivo su misura.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- ══════════════════ FOOTER ══════════════════ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="ft-brand">
+        <a class="logo" onclick="go('home')" style="cursor:pointer;">
+          <svg class="logo-mark" viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="21,3 39,39 3,39" fill="none" stroke="#B8100A" stroke-width="3" stroke-linejoin="round"/>
+            <polygon points="21,15 31,37 11,37" fill="#B8100A"/>
+          </svg>
+          <div class="logo-text"><span class="logo-name" style="color:white;">Delta Impianti</span><span class="logo-sub">Portoscuso · Sulcis Iglesiente</span></div>
+        </a>
+        <p>Delta Impianti Snc di Boi Stefano e Usai Luca. Impianti elettrici civili, industriali e sistemi tecnologici nel Sulcis Iglesiente.</p>
+        <div class="ft-social">
+          <a href="#" class="ft-soc-btn" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" class="ft-soc-btn" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="https://wa.me/39XXXXXXXXXX" class="ft-soc-btn" aria-label="WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.004 2C6.477 2 2 6.478 2 12.004c0 1.77.463 3.43 1.27 4.875L2 22l5.266-1.243A9.958 9.958 0 0012.004 22C17.53 22 22 17.522 22 12.004 22 6.477 17.53 2 12.004 2zm0 18.167a8.145 8.145 0 01-4.151-1.136l-.298-.177-3.124.737.777-3.018-.194-.31A8.149 8.149 0 013.838 12c0-4.508 3.659-8.167 8.167-8.167 4.508 0 8.167 3.659 8.167 8.167 0 4.509-3.659 8.167-8.168 8.167z"/></svg></a>
+        </div>
+      </div>
+      <div class="ft-col"><h4>Navigazione</h4><ul><li><a onclick="go('home')">Home</a></li><li><a onclick="go('about')">Chi Siamo</a></li><li><a onclick="go('services')">Servizi</a></li><li><a onclick="go('works')">Realizzazioni</a></li><li><a onclick="go('contacts')">Contatti</a></li></ul></div>
+      <div class="ft-col"><h4>Servizi</h4><ul><li><a onclick="go('services')">Impianti Elettrici</a></li><li><a onclick="go('services')">Fotovoltaico</a></li><li><a onclick="go('services')">Videosorveglianza</a></li><li><a onclick="go('services')">Sistemi Allarme</a></li><li><a onclick="go('services')">Reti Dati e TV</a></li></ul></div>
+      <div class="ft-col"><h4>Contatti</h4>
+        <div class="ft-contact-line"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.65 3.36 2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>0781 509000</span></div>
+        <div class="ft-contact-line"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span>info@deltaimpianti.it</span></div>
+        <div class="ft-contact-line"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Traversa Asproni 7<br>09010 Portoscuso (SU)</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Delta Impianti Snc di Boi Stefano e Usai Luca – P.IVA XXXXXXXX – Tutti i diritti riservati</p>
+      <p><a href="#">Privacy Policy</a> &nbsp;·&nbsp; <a href="#">Cookie Policy</a> &nbsp;·&nbsp; <a href="#">D.M. 37/2008</a></p>
+    </div>
+  </div>
+</footer>
+
 <script>
-const hamburger = document.getElementById('hamburger');
-const navMenu = document.getElementById('navMenu');
-const overlay = document.getElementById('overlay');
-hamburger.addEventListener('click', () => {
-  navMenu.classList.toggle('open');
-  overlay.classList.toggle('open');
+// ── NAVIGATION ──
+function go(p){
+  document.querySelectorAll('.page').forEach(el=>el.classList.remove('active'));
+  document.querySelectorAll('.nav-links a').forEach(a=>a.classList.remove('active'));
+  const page=document.getElementById('page-'+p);
+  if(page){page.classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}
+  const nl=document.getElementById('nl-'+p);
+  if(nl)nl.classList.add('active');
+  const metas={
+    home:{t:'Impianti Elettrici Portoscuso | Delta Impianti',d:'Delta Impianti realizza impianti elettrici civili e industriali a Portoscuso e nel Sulcis Iglesiente. Fotovoltaico, videosorveglianza, allarmi. Preventivi gratuiti.'},
+    about:{t:'Chi Siamo | Delta Impianti Portoscuso',d:'Delta Impianti Snc di Boi Stefano e Usai Luca, la nostra storia e i nostri valori nel settore impiantistico in Sardegna.'},
+    services:{t:'Servizi Impiantistici | Delta Impianti Portoscuso',d:'Impianti elettrici, fotovoltaico, videosorveglianza, allarmi, reti dati a Portoscuso e Sulcis Iglesiente. Preventivi gratuiti.'},
+    works:{t:'Realizzazioni | Delta Impianti Portoscuso',d:'I lavori realizzati da Delta Impianti nel Sulcis Iglesiente: impianti elettrici, fotovoltaico, videosorveglianza.'},
+    contacts:{t:'Contatti e Preventivo | Delta Impianti Portoscuso',d:'Richiedi un preventivo gratuito per impianti elettrici a Portoscuso. Risposta entro 24 ore.'}
+  };
+  if(metas[p]){document.title=metas[p].t;document.querySelector('meta[name="description"]').setAttribute('content',metas[p].d);}
+  initReveal();
+}
+
+// ── NAVBAR SCROLL ──
+window.addEventListener('scroll',()=>{
+  const nb=document.getElementById('navbar');
+  if(window.scrollY>60){nb.classList.remove('at-top');nb.classList.add('scrolled');}
+  else{nb.classList.add('at-top');nb.classList.remove('scrolled');}
 });
-overlay.addEventListener('click', () => {
-  navMenu.classList.remove('open');
-  overlay.classList.remove('open');
-});
-document.querySelectorAll('.faq-question').forEach(q => {
-  q.addEventListener('click', () => {
-    const item = q.parentElement;
-    document.querySelectorAll('.faq-item.open').forEach(i => { if(i !== item) i.classList.remove('open'); });
-    item.classList.toggle('open');
+
+// ── MOBILE MENU ──
+function toggleMenu(){
+  document.getElementById('mobmenu').classList.toggle('open');
+  document.getElementById('ham').classList.toggle('open');
+}
+function closeMenu(){
+  document.getElementById('mobmenu').classList.remove('open');
+  document.getElementById('ham').classList.remove('open');
+}
+
+// ── FAQ ──
+function toggleFaq(el){
+  const item=el.parentElement;
+  const open=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+  if(!open)item.classList.add('open');
+}
+
+// ── WORKS FILTER ──
+function filterW(cat,btn){
+  document.querySelectorAll('.wf-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.work-card').forEach(c=>{
+    c.style.display=(cat==='all'||c.dataset.cat===cat)?'':'none';
   });
-});
+}
+
+// ── FORM ──
+function sendForm(){
+  const n=document.getElementById('f-nome').value.trim();
+  const t=document.getElementById('f-tel').value.trim();
+  const s=document.getElementById('f-svc').value;
+  if(!n||!t||!s){alert('Compila i campi obbligatori: Nome, Telefono e Tipo di servizio.');return;}
+  document.getElementById('fbody').style.display='none';
+  document.getElementById('fsuccess').classList.add('show');
+}
+
+// ── REVEAL ON SCROLL ──
+function initReveal(){
+  const obs=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target);}});
+  },{threshold:0.1});
+  document.querySelectorAll('.reveal:not(.visible)').forEach(el=>obs.observe(el));
+}
+initReveal();
 </script>
 </body>
 </html>
