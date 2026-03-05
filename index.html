@@ -98,7 +98,6 @@ h1,h2,h3,h4{font-family:var(--font-display);line-height:1.1;}
 
 /* ── NAVBAR ── */
 .navbar{position:fixed;top:0;left:0;right:0;z-index:200;transition:var(--t);}
-.navbar.at-top{background:transparent;}
 .navbar.scrolled{background:rgba(253,252,251,0.96);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--border-light);box-shadow:var(--shadow-sm);}
 .nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px;max-width:1200px;margin:0 auto;padding:0 28px;}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;cursor:pointer;}
@@ -106,21 +105,15 @@ h1,h2,h3,h4{font-family:var(--font-display);line-height:1.1;}
 .logo-text{display:flex;flex-direction:column;line-height:1.15;}
 .logo-name{font-family:var(--font-display);font-size:19px;font-weight:700;color:var(--ink);letter-spacing:-0.3px;}
 .logo-sub{font-size:10px;font-weight:500;color:var(--mid);letter-spacing:1.5px;text-transform:uppercase;}
-.navbar.at-top .logo-name{color:var(--white);}
-.navbar.at-top .logo-sub{color:rgba(255,255,255,0.6);}
 .nav-links{display:flex;align-items:center;gap:2px;list-style:none;}
 .nav-links a{font-size:13px;font-weight:500;color:var(--ink-3);text-decoration:none;padding:8px 14px;border-radius:var(--r);transition:var(--t);cursor:pointer;letter-spacing:0.1px;}
 .nav-links a:hover,.nav-links a.active{color:var(--ink);background:rgba(0,0,0,0.05);}
-.navbar.at-top .nav-links a{color:rgba(255,255,255,0.8);}
-.navbar.at-top .nav-links a:hover{color:var(--white);background:rgba(255,255,255,0.1);}
 .nav-actions{display:flex;align-items:center;gap:12px;}
 .nav-tel{display:flex;align-items:center;gap:7px;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;transition:var(--t);}
 .nav-tel svg{color:var(--red);width:14px;height:14px;}
 .nav-tel:hover{color:var(--red);}
-.navbar.at-top .nav-tel{color:var(--white);}
 .ham{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px;}
 .ham span{display:block;width:22px;height:1.5px;background:var(--ink);border-radius:1px;transition:var(--t);}
-.navbar.at-top .ham span{background:var(--white);}
 .ham.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg);}
 .ham.open span:nth-child(2){opacity:0;}
 .ham.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg);}
@@ -401,14 +394,6 @@ footer{background:var(--ink-2);color:var(--white);padding:72px 0 32px;}
 .reveal-d3{transition-delay:0.3s;}
 .reveal-d4{transition-delay:0.4s;}
 
-/* ── HERO TOP STRIP ── */
-.hero-topbar{position:absolute;top:0;left:0;right:0;background:var(--red);padding:8px 0;z-index:2;}
-.hero-topbar-inner{display:flex;align-items:center;justify-content:center;gap:28px;flex-wrap:wrap;}
-.hero-topbar-item{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:500;color:rgba(255,255,255,0.9);}
-.hero-topbar-item svg{width:13px;height:13px;color:rgba(255,255,255,0.7);}
-.hero-topbar-item a{color:rgba(255,255,255,0.9);text-decoration:none;}
-.hero-topbar-item a:hover{color:var(--white);}
-
 /* ── RESPONSIVE ── */
 @media(max-width:1024px){
   .footer-top{grid-template-columns:1fr 1fr;}
@@ -432,8 +417,6 @@ footer{background:var(--ink-2);color:var(--white);padding:72px 0 32px;}
   .nav-links,.nav-actions .nav-tel,.nav-actions .btn-ghost{display:none;}
   .ham{display:flex;}
   .hero{padding:96px 0 56px;}
-  .hero-topbar-inner{gap:16px;}
-  .hero-topbar-item:nth-child(2){display:none;}
   .hero-trust{flex-direction:column;gap:12px;}
   .hero-actions{flex-direction:column;}
   .hero-actions .btn{width:100%;justify-content:center;}
@@ -463,7 +446,7 @@ footer{background:var(--ink-2);color:var(--white);padding:72px 0 32px;}
 </a>
 
 <!-- NAVBAR -->
-<nav class="navbar at-top" id="navbar">
+<nav class="navbar scrolled" id="navbar">
   <div class="nav-inner">
     <a class="logo" onclick="go('home')">
       <svg class="logo-mark" viewBox="0 0 42 42" xmlns="http://www.w3.org/2000/svg">
@@ -510,23 +493,6 @@ footer{background:var(--ink-2);color:var(--white);padding:72px 0 32px;}
 <div class="page active" id="page-home">
 
   <section class="hero">
-    <!-- Top info bar -->
-    <div class="hero-topbar">
-      <div class="wrap hero-topbar-inner">
-        <div class="hero-topbar-item">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.65 3.36 2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          <a href="tel:+390781509000">0781 509000</a>
-        </div>
-        <div class="hero-topbar-item">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-          <a href="mailto:info@deltaimpianti.it">info@deltaimpianti.it</a>
-        </div>
-        <div class="hero-topbar-item">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-          Lun–Ven 08:00–18:00 · Sab 08:00–13:00
-        </div>
-      </div>
-    </div>
     <div class="hero-canvas">
       <div class="hero-grid"></div>
       <div class="hero-stripe"></div>
@@ -1204,7 +1170,7 @@ footer{background:var(--ink-2);color:var(--white);padding:72px 0 32px;}
         <div class="ft-social">
           <a href="#" class="ft-soc-btn" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
           <a href="#" class="ft-soc-btn" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
-          <a href="https://wa.me/39XXXXXXXXXX" class="ft-soc-btn" aria-label="WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.004 2C6.477 2 2 6.478 2 12.004c0 1.77.463 3.43 1.27 4.875L2 22l5.266-1.243A9.958 9.958 0 0012.004 22C17.53 22 22 17.522 22 12.004 22 6.477 17.53 2 12.004 2zm0 18.167a8.145 8.145 0 01-4.151-1.136l-.298-.177-3.124.737.777-3.018-.194-.31A8.149 8.149 0 013.838 12c0-4.508 3.659-8.167 8.167-8.167 4.508 0 8.167 3.659 8.167 8.167 0 4.509-3.659 8.167-8.168 8.167z"/></svg></a>
+          <a href="https://wa.me/390781509000" class="ft-soc-btn" aria-label="WhatsApp"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.004 2C6.477 2 2 6.478 2 12.004c0 1.77.463 3.43 1.27 4.875L2 22l5.266-1.243A9.958 9.958 0 0012.004 22C17.53 22 22 17.522 22 12.004 22 6.477 17.53 2 12.004 2zm0 18.167a8.145 8.145 0 01-4.151-1.136l-.298-.177-3.124.737.777-3.018-.194-.31A8.149 8.149 0 013.838 12c0-4.508 3.659-8.167 8.167-8.167 4.508 0 8.167 3.659 8.167 8.167 0 4.509-3.659 8.167-8.168 8.167z"/></svg></a>
         </div>
       </div>
       <div class="ft-col"><h4>Navigazione</h4><ul><li><a onclick="go('home')">Home</a></li><li><a onclick="go('about')">Chi Siamo</a></li><li><a onclick="go('services')">Servizi</a></li><li><a onclick="go('works')">Realizzazioni</a></li><li><a onclick="go('contacts')">Contatti</a></li></ul></div>
@@ -1242,11 +1208,10 @@ function go(p){
   initReveal();
 }
 
-// ── NAVBAR SCROLL ──
+// ── NAVBAR SCROLL ── (always scrolled/white)
 window.addEventListener('scroll',()=>{
   const nb=document.getElementById('navbar');
-  if(window.scrollY>60){nb.classList.remove('at-top');nb.classList.add('scrolled');}
-  else{nb.classList.add('at-top');nb.classList.remove('scrolled');}
+  nb.classList.add('scrolled');
 });
 
 // ── MOBILE MENU ──
